@@ -35,9 +35,10 @@ ship.
   questions (`bio-anat-19-*`); 2026-09-14 — 229 `digestive_system`
   questions (`bio-anat-20-*`); 2026-11-25 — 128 `metabolism` questions
   (`bio-anat-21-001` through `bio-anat-21-128`); 2026-11-26 — 141
-  `urinary_system` questions (`bio-anat-22-001` through `bio-anat-22-141`).
-  Further topics (fluids_and_acid-bases onward) will be added as they are
-  vetted.
+  `urinary_system` questions (`bio-anat-22-001` through `bio-anat-22-141`);
+  2026-11-26 — 93 `fluids_and_acid-bases` questions (`bio-anat-23-001`
+  through `bio-anat-23-093`). Further topics (reproductive_system onward)
+  will be added as they are vetted.
 - **Questions written for this project:** 6 of the 128 `metabolism`
   questions were written for this project to fill coverage gaps against the
   OpenStax *Anatomy and Physiology 2e* chapter 24 learning objectives:
@@ -56,6 +57,13 @@ ship.
   OpenStax A&P 2e, MedlinePlus and StatPearls (NCBI Bookshelf); the wording is
   the project's own. The topic's other 131 questions are adapted from Anson
   and went through the same multi-pass review as metabolism.
+- **Questions written for this project, fluids_and_acid-bases:** 3 of the 93
+  `fluids_and_acid-bases` questions were written for this project to fill
+  coverage gaps against the OpenStax *Anatomy and Physiology 2e* chapter 26
+  learning objectives: `bio-anat-23-029`, `-046`, `-047`. They are not from
+  Anson. Their facts come from OpenStax A&P 2e and the Merck Manual; the
+  wording is the project's own. The topic's other 90 questions are adapted
+  from Anson and went through the same multi-pass review as metabolism.
 - **Changes made:** same treatment as Volume 1 — short-answer / fill-in items
   converted to multiple choice with project-written distractors; a few items
   lightly reworded (e.g. one grammar fix); questions reorganized under this

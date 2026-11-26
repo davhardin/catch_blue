@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "bio-anat-23-001",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "pH is a measure of the concentration of the _____.",
+    "choices": [
+      "hydrogen ions",
+      "hydroxide ions",
+      "bicarbonate ions",
+      "dissolved carbon dioxide"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-002",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A buffer is a substance which, when in solution, is able to _____, so that the _____.",
+    "choices": [
+      "bind or release hydrogen ions; pH remains nearly constant",
+      "bind or release sodium ions; osmolarity remains nearly constant",
+      "bind or release hydrogen ions; osmolarity remains nearly constant",
+      "bind or release sodium ions; pH remains nearly constant"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-003",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The strength of an acid or base refers to its _____: a strong acid, for example, will _____ in water.",
+    "choices": [
+      "ability to ionize; completely dissociate",
+      "concentration; completely dissociate",
+      "ability to ionize; partially dissociate",
+      "concentration; partially dissociate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-004",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "At a normal arterial pH of 7.40, the blood holds bicarbonate and carbonic acid in a ratio of about _____.",
+    "choices": [
+      "20:1",
+      "1:20",
+      "10:1",
+      "1:1"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-005",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The pH of body fluids must be held within narrow limits, mainly because a change in H+ concentration alters the shape, and so the function, of _____.",
+    "choices": [
+      "proteins such as enzymes",
+      "phospholipids in cell membranes",
+      "triglycerides in adipose tissue",
+      "glycogen stored in the liver"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-006",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Buffers in the blood respond almost instantly to small changes in pH, but the levels of their components are adjusted more slowly by the _____.",
+    "choices": [
+      "lungs and kidneys",
+      "heart and kidneys",
+      "lungs and digestive tract",
+      "heart and digestive tract"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-007",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Inside cells, most buffering is done by proteins and by the _____ buffer system.",
+    "choices": [
+      "phosphate",
+      "bicarbonate",
+      "ammonia",
+      "sulfate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-008",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Protein buffers work in plasma as well as inside cells. In whole blood, the protein that does most of this buffering is _____.",
+    "choices": [
+      "hemoglobin",
+      "albumin",
+      "fibrinogen",
+      "myoglobin"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-009",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When hydrogen ions are added to a bicarbonate buffer system in the body, they bind to _____ to form _____.",
+    "choices": [
+      "bicarbonate; carbonic acid",
+      "carbonic acid; bicarbonate",
+      "carbon dioxide; carbonic acid",
+      "carbonate; bicarbonate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-010",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When hydrogen ions are removed from a bicarbonate buffer system in the body, _____ releases hydrogen ions which replace those that were removed.",
+    "choices": [
+      "carbonic acid",
+      "bicarbonate",
+      "carbon dioxide",
+      "water"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-011",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When hydrogen ions are added to a phosphate buffer system in the body, they bind to _____ to form _____.",
+    "choices": [
+      "hydrogen phosphate; dihydrogen phosphate",
+      "dihydrogen phosphate; hydrogen phosphate",
+      "phosphoric acid; dihydrogen phosphate",
+      "phosphate; phosphoric acid"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-012",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When hydrogen ions are removed from a phosphate buffer system in the body, _____ releases hydrogen ions which replace those that were removed.",
+    "choices": [
+      "dihydrogen phosphate",
+      "hydrogen phosphate",
+      "phosphoric acid",
+      "calcium phosphate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-013",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Proteins can act as buffers because their building blocks carry _____ groups and _____ groups, which can take up or give off H+ as the pH changes.",
+    "choices": [
+      "amino; carboxyl",
+      "amino; hydroxyl",
+      "methyl; carboxyl",
+      "methyl; hydroxyl"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-014",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Breathing faster and deeper than the body's CO2 production requires lowers arterial PCO2 below normal. This low arterial PCO2 is called _____.",
+    "choices": [
+      "hypocapnia",
+      "hypercapnia",
+      "hypoxemia",
+      "hyperoxia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-015",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "H+ added to the blood combines with bicarbonate to form carbonic acid, which breaks down to water and CO2. An increase in _____ removes that CO2, and so rids the body of the acid.",
+    "choices": [
+      "breathing rate",
+      "urine output",
+      "heart rate",
+      "bicarbonate reabsorption"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-016",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Changes in blood pH brought about by changes in breathing rate take _____.",
+    "choices": [
+      "several minutes",
+      "several seconds",
+      "several hours",
+      "several days"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-017",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "For the kidneys to alter blood pH, up to _____ may be required.",
+    "choices": [
+      "several days",
+      "several minutes",
+      "several seconds",
+      "several weeks"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-018",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "In renal compensation for hypercapnia, the H+ that tubule cells secrete into the urine and the bicarbonate they return to the blood both come from _____.",
+    "choices": [
+      "carbonic acid made in the cells from CO2 and water",
+      "carbonic acid filtered from the plasma at the glomerulus",
+      "phosphate filtered from the plasma at the glomerulus",
+      "lactic acid made in the cells by glycolysis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-019",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "When a large number of hydrogen ions are secreted into the urine, the bicarbonate/carbonic acid equilibrium in the urine is shifted toward formation of _____, which can enter the cells of the PCT or collecting duct and be reused. This prevents the urine from becoming too acidic.",
+    "choices": [
+      "CO2",
+      "bicarbonate",
+      "ammonia",
+      "phosphate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-020",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Some of the hydrogen ions that are secreted into the urine are buffered by the _____ that is present there. This prevents the urine from becoming too acidic.",
+    "choices": [
+      "hydrogen phosphate",
+      "urea",
+      "creatinine",
+      "chloride"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-021",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the collecting duct, H+ is secreted into the urine by the _____ cells, which also return bicarbonate to the blood.",
+    "choices": [
+      "intercalated",
+      "principal",
+      "parietal",
+      "juxtaglomerular"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-022",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Hydrogen ion secretion into the urine stops once the urine's pH has fallen to about _____.",
+    "choices": [
+      "4.5",
+      "3.0",
+      "6.0",
+      "7.0"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-023",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Unlike carbonic acid, fixed acids, such as the sulfuric acid made when proteins are broken down, are eliminated from the body by the _____.",
+    "choices": [
+      "kidneys",
+      "lungs",
+      "liver",
+      "sweat glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-024",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "When the kidneys reabsorb extra bicarbonate to correct an acidosis, they reabsorb less _____, so that the plasma stays electrically neutral.",
+    "choices": [
+      "chloride",
+      "sodium",
+      "potassium",
+      "calcium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-025",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Amino acid nitrogen is normally disposed of as urea, but when the blood is acidic, the liver diverts some of it into _____, which the kidneys use to excrete acid.",
+    "choices": [
+      "glutamine",
+      "alanine",
+      "uric acid",
+      "creatinine"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-026",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Aging: Fluids & Electrolytes",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As a percentage of body mass, total body water is typically highest in _____ and lowest in _____.",
+    "choices": [
+      "infants; older adults",
+      "older adults; infants",
+      "young adults; infants",
+      "older adults; young adults"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-027",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Aging: Fluids & Electrolytes",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Older adults usually have a smaller percentage of body water than young adults of the same weight, mainly because _____.",
+    "choices": [
+      "muscle, which holds much water, shrinks while fat, which holds little, increases",
+      "fat, which holds much water, shrinks while muscle, which holds little, increases",
+      "bone, which holds much water, loses mass as its mineral is resorbed",
+      "plasma, which holds much water, shrinks as red blood cells multiply"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-028",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Aging: Fluids & Electrolytes",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "An older adult loses water during a heat wave but does not feel thirsty until dehydration is well advanced. The likeliest explanation is an age-related _____.",
+    "choices": [
+      "weakening of the thirst response",
+      "decline in the kidneys' ability to concentrate urine",
+      "increase in the release of ADH",
+      "decrease in insensible water loss"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-029",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Aging: Fluids & Electrolytes",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Because the aging kidney is less able to dilute urine and excrete excess water, an older adult who drinks a large volume of water quickly is at greater risk of _____.",
+    "choices": [
+      "hyponatremia",
+      "hypernatremia",
+      "hypercalcemia",
+      "dehydration"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-030",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A person whose arterial blood pH is 7.50 _____.",
+    "choices": [
+      "is in alkalosis",
+      "is in acidosis",
+      "has a pH within the normal range",
+      "has a pH too high to survive"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-031",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "To diagnose an acid–base disorder, and to tell a respiratory cause from a metabolic one, clinicians use three arterial blood values: pH, _____.",
+    "choices": [
+      "PCO2 and bicarbonate concentration",
+      "PO2 and bicarbonate concentration",
+      "PCO2 and potassium concentration",
+      "PO2 and potassium concentration"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-032",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Whatever its cause, an arterial PCO2 above normal shows that _____.",
+    "choices": [
+      "alveolar ventilation is too low for the rate of CO2 production",
+      "alveolar ventilation is too high for the rate of CO2 production",
+      "plasma bicarbonate is lower than normal",
+      "the kidneys are secreting too little H+"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-033",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In respiratory acidosis, the primary change in arterial blood is a _____.",
+    "choices": [
+      "rise in PCO2",
+      "fall in PCO2",
+      "rise in bicarbonate",
+      "fall in bicarbonate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-034",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In respiratory alkalosis, the primary change in arterial blood is a _____.",
+    "choices": [
+      "fall in PCO2",
+      "rise in PCO2",
+      "rise in bicarbonate",
+      "fall in bicarbonate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-035",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Metabolic acidosis is caused by _____.",
+    "choices": [
+      "a gain of acid other than carbonic acid, or a loss of bicarbonate",
+      "a loss of acid other than carbonic acid, or a gain of bicarbonate",
+      "retention of CO2 because breathing is too slow",
+      "loss of CO2 because breathing is too fast"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-036",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Metabolic alkalosis is caused by _____.",
+    "choices": [
+      "a loss of acid other than carbonic acid, or a gain of bicarbonate",
+      "a gain of acid other than carbonic acid, or a loss of bicarbonate",
+      "retention of CO2 because breathing is too slow",
+      "loss of CO2 because breathing is too fast"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-037",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "A drug overdose that adds acid to the blood and also depresses breathing produces _____.",
+    "choices": [
+      "metabolic and respiratory acidosis together",
+      "metabolic acidosis with respiratory compensation",
+      "respiratory acidosis with renal compensation",
+      "metabolic acidosis and respiratory alkalosis together"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-038",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "One common cause of _____ is the production of excessive amounts of ketoacids (ketone bodies) in uncontrolled diabetes.",
+    "choices": [
+      "metabolic acidosis",
+      "respiratory acidosis",
+      "metabolic alkalosis",
+      "respiratory alkalosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-039",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "One common cause of _____ is emphysema, in which the body's ability to expel carbon dioxide through the lungs is impaired.",
+    "choices": [
+      "respiratory acidosis",
+      "metabolic acidosis",
+      "respiratory alkalosis",
+      "metabolic alkalosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-040",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "The loss of stomach acid due to vomiting, as would occur with an acute stomach illness, is one possible cause of _____.",
+    "choices": [
+      "metabolic alkalosis",
+      "metabolic acidosis",
+      "respiratory alkalosis",
+      "respiratory acidosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-041",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "_____ is often caused by pain or anxiety, which can make a person breathe too fast and blow off too much carbon dioxide.",
+    "choices": [
+      "Respiratory alkalosis",
+      "Respiratory acidosis",
+      "Metabolic alkalosis",
+      "Metabolic acidosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-042",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A patient with metabolic acidosis from severe diarrhea compensates mainly by _____.",
+    "choices": [
+      "breathing faster and deeper to exhale more CO2",
+      "breathing slower and shallower to retain CO2",
+      "excreting more bicarbonate in the urine",
+      "secreting less H+ into the urine"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-043",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A patient with metabolic alkalosis from overuse of antacids compensates mainly by _____.",
+    "choices": [
+      "breathing slower and shallower to retain CO2",
+      "breathing faster and deeper to exhale more CO2",
+      "secreting more H+ into the urine",
+      "reabsorbing more bicarbonate in the kidneys"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-044",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A patient with chronic lung disease has been retaining CO2 for several days. Their arterial pH is now closer to normal than it was at first, mainly because _____.",
+    "choices": [
+      "the kidneys have raised the plasma bicarbonate concentration",
+      "the kidneys have lowered the plasma bicarbonate concentration",
+      "the lungs have begun to exhale the extra CO2",
+      "plasma proteins have bound the extra H+"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-045",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "During renal compensation for respiratory alkalosis, the kidneys _____.",
+    "choices": [
+      "secrete less H+ and excrete more bicarbonate",
+      "secrete more H+ and reabsorb more bicarbonate",
+      "secrete more H+ and excrete more bicarbonate",
+      "secrete less H+ and reabsorb more bicarbonate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-046",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "An arterial blood sample shows pH 7.29, PCO2 55 mm Hg and bicarbonate 25 mEq/L. This pattern fits _____.",
+    "choices": [
+      "uncompensated respiratory acidosis",
+      "uncompensated metabolic acidosis",
+      "respiratory acidosis with renal compensation",
+      "metabolic alkalosis with respiratory compensation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-047",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Disorders of Acid-Base Balance",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "An arterial blood sample shows pH 7.31, PCO2 30 mm Hg and bicarbonate 15 mEq/L. This pattern fits _____.",
+    "choices": [
+      "metabolic acidosis with respiratory compensation",
+      "respiratory alkalosis with renal compensation",
+      "respiratory acidosis with renal compensation",
+      "uncompensated metabolic acidosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-048",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Extracellular fluid is rich in _____, whereas intracellular fluid is rich in _____.",
+    "choices": [
+      "sodium and chloride; potassium and phosphate",
+      "potassium and phosphate; sodium and chloride",
+      "sodium and potassium; chloride and phosphate",
+      "chloride and phosphate; sodium and potassium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-049",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In intracellular fluid, the most abundant anions are phosphates and _____.",
+    "choices": [
+      "proteins",
+      "chloride",
+      "bicarbonate",
+      "glycogen"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-050",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The plasma levels of sodium and potassium are described by the terms _____ and _____.",
+    "choices": [
+      "natremia; kalemia",
+      "kalemia; natremia",
+      "natriuresis; kaliuresis",
+      "kaliuresis; natriuresis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-051",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A person whose adrenal cortex makes too little aldosterone tends to develop _____.",
+    "choices": [
+      "sodium loss and hyperkalemia",
+      "sodium loss and hypokalemia",
+      "sodium retention and hyperkalemia",
+      "sodium retention and hypokalemia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-052",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the renin–angiotensin pathway, the hormone that acts on the adrenal cortex to increase aldosterone release is _____.",
+    "choices": [
+      "angiotensin II",
+      "angiotensin I",
+      "renin",
+      "angiotensinogen"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-053",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Aldosterone release is also triggered by a rise in plasma K+, which is detected by _____.",
+    "choices": [
+      "cells of the adrenal cortex itself",
+      "juxtaglomerular cells of the kidney",
+      "osmoreceptors in the hypothalamus",
+      "principal cells of the collecting duct"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-054",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "In hyperkalemia, the high K+ concentration outside excitable cells such as cardiac muscle fibers means that the cells _____.",
+    "choices": [
+      "are depolarized, so their resting potential is closer to threshold",
+      "are hyperpolarized, so their resting potential is farther from threshold",
+      "lose their Na+ gradient, because the Na+/K+ pump stops working",
+      "gain K+, so their resting potential becomes more negative"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-055",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Acidosis tends to cause hyperkalemia because, as H+ moves into cells, _____.",
+    "choices": [
+      "K+ leaves the cells in exchange",
+      "Na+ leaves the cells in exchange",
+      "K+ enters the cells along with it",
+      "Na+ enters the cells along with it"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-056",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The kidneys adjust sodium balance mainly by changing how much sodium is _____, but adjust potassium balance mainly by changing how much potassium is _____.",
+    "choices": [
+      "reabsorbed; secreted",
+      "secreted; reabsorbed",
+      "filtered; reabsorbed",
+      "secreted; filtered"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-057",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "On a diet very low in potassium, plasma K+ falls, because unlike sodium, potassium _____.",
+    "choices": [
+      "keeps being lost in the urine even when intake is low",
+      "is moved into bone for storage when intake is low",
+      "is secreted faster by the kidneys when intake is low",
+      "is poorly absorbed from food by the small intestine"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-058",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Apart from responding to aldosterone, the principal cells of the collecting duct secrete more K+ whenever _____.",
+    "choices": [
+      "the K+ concentration of the interstitial fluid rises",
+      "the K+ concentration of the filtrate in the duct rises",
+      "the pH of the blood in the peritubular capillaries falls",
+      "the osmolarity of the blood plasma falls"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-059",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Besides causing hypokalemia, an excess of aldosterone tends to produce the acid–base disorder _____.",
+    "choices": [
+      "metabolic alkalosis",
+      "metabolic acidosis",
+      "respiratory alkalosis",
+      "respiratory acidosis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-060",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Accidental removal of the parathyroid glands during thyroid surgery can cause _____.",
+    "choices": [
+      "hypocalcemia",
+      "hypercalcemia",
+      "hypokalemia",
+      "hyperkalemia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-061",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The major reservoir for calcium in the body is the _____.",
+    "choices": [
+      "skeleton",
+      "liver",
+      "blood plasma",
+      "sarcoplasmic reticulum of muscle"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-062",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As renal reabsorption of _____ increases, reabsorption of hydrogen phosphate (HPO4 2-) decreases in order to avoid formation of an insoluble precipitate in blood and tissue or in urine.",
+    "choices": [
+      "calcium",
+      "sodium",
+      "potassium",
+      "chloride"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-063",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A tumor of a parathyroid gland that secretes excess hormone tends to cause _____.",
+    "choices": [
+      "hypercalcemia",
+      "hypocalcemia",
+      "hyperkalemia",
+      "hypokalemia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-064",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Calcitriol, the active form of vitamin D, increases the small intestine's absorption of phosphate and, above all, of _____.",
+    "choices": [
+      "calcium",
+      "iron",
+      "sodium",
+      "potassium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-065",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the skeleton, parathyroid hormone raises blood calcium by increasing the activity of _____.",
+    "choices": [
+      "osteoclasts",
+      "osteoblasts",
+      "osteocytes",
+      "chondrocytes"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-066",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A minor influence on blood calcium in adults is the hormone _____, which is released by the _____ and encourages bone formation.",
+    "choices": [
+      "calcitonin; thyroid gland",
+      "calcitonin; parathyroid glands",
+      "parathyroid hormone; thyroid gland",
+      "parathyroid hormone; parathyroid glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-067",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "_____ is the major anion in the ECF, and is a contributor to the osmotic pressure of the blood.",
+    "choices": [
+      "Chloride",
+      "Bicarbonate",
+      "Phosphate",
+      "Sulfate"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-068",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Electrolyte Balance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "For phosphate and several other ions, the kidneys reabsorb what is filtered only up to the transport maximum of their carriers, and the excess is lost in the urine. As a result, the transport maximum _____.",
+    "choices": [
+      "sets a ceiling on the ion's plasma concentration",
+      "sets a floor under the ion's plasma concentration",
+      "sets the rate at which the ion is filtered",
+      "sets how much of the ion is stored in bone"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-069",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In a relatively lean individual, about 2/3 of their body water is _____, and roughly 1/3 is _____.",
+    "choices": [
+      "intracellular; extracellular",
+      "extracellular; intracellular",
+      "interstitial; intracellular",
+      "plasma; interstitial"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-070",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Extracellular fluid consists mainly of blood plasma and _____.",
+    "choices": [
+      "interstitial fluid",
+      "lymph",
+      "cerebrospinal fluid",
+      "synovial fluid"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-071",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Water lost by evaporation from the lungs and the skin, without our being aware of it, is called _____ water loss.",
+    "choices": [
+      "insensible",
+      "sensible",
+      "metabolic",
+      "facultative"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-072",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In a resting adult in a mild climate, the largest share of daily water loss is through _____.",
+    "choices": [
+      "urine",
+      "sweat",
+      "feces",
+      "evaporation from the skin and lungs"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-073",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Changes in _____ are the primary trigger for the release of ADH and for the sensation of thirst.",
+    "choices": [
+      "plasma osmolarity",
+      "blood pressure",
+      "blood volume",
+      "plasma pH"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-074",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "After a person drinks a large volume of water, the fall in plasma osmolarity _____.",
+    "choices": [
+      "inhibits both ADH release and thirst",
+      "stimulates both ADH release and thirst",
+      "inhibits ADH release but stimulates thirst",
+      "stimulates ADH release but inhibits thirst"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-075",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Besides a rise in plasma osmolarity, thirst is stimulated by _____, which rises when a large fall in blood volume makes the kidneys release renin.",
+    "choices": [
+      "angiotensin II",
+      "aldosterone",
+      "antidiuretic hormone",
+      "atrial natriuretic peptide"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-076",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Thirst fades as soon as a person starts drinking, because of signals from _____.",
+    "choices": [
+      "receptors in the mouth, throat and stomach",
+      "osmoreceptors in the hypothalamus of the brain",
+      "baroreceptors in the carotid sinus and aortic arch",
+      "stretch receptors in the walls of the atria"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-077",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Because thirst fades as soon as fluid is swallowed, people who lose a lot of water by sweating during long exercise often _____.",
+    "choices": [
+      "drink less than they lost and stay dehydrated",
+      "drink more than they lost and become over-hydrated",
+      "drink just what they lost and restore their balance",
+      "drink less than they lost, and their kidneys make up the difference"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-078",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Because urine can only be concentrated to a certain point, the minimal daily water loss through urine in an average adult is approximately _____.",
+    "choices": [
+      "500 mL",
+      "100 mL",
+      "1500 mL",
+      "3000 mL"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-079",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Water lost by evaporation from the skin and lungs, together with the minimal daily water loss through urine, makes up the _____ water loss. This amount must be replaced every day.",
+    "choices": [
+      "obligatory",
+      "facultative",
+      "sensible",
+      "metabolic"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-080",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Metabolic water is the water produced when _____.",
+    "choices": [
+      "electrons pass to oxygen at the end of the electron transport chain",
+      "large food molecules are broken down by hydrolysis in the digestive tract",
+      "ATP is split into ADP and phosphate in working muscle fibers",
+      "carbon dioxide combines with water inside red blood cells"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-081",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Common causes of dehydration include repeated vomiting, diarrhea and _____.",
+    "choices": [
+      "heavy sweating during long endurance exercise",
+      "drinking water faster than the kidneys can excrete it",
+      "kidney failure that limits urine output",
+      "excess secretion of ADH by the posterior pituitary"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-082",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "After a sudden hemorrhage, ADH is released because the fall in blood pressure and volume is detected by _____.",
+    "choices": [
+      "baroreceptors in the large arteries and atria",
+      "osmoreceptors in the hypothalamus",
+      "central chemoreceptors in the medulla oblongata",
+      "macula densa cells in the kidney"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-083",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "High levels of ADH produce urine that is _____.",
+    "choices": [
+      "small in volume and concentrated",
+      "large in volume and dilute",
+      "small in volume and dilute",
+      "large in volume and concentrated"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-084",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Over-hydration can dilute the ECF enough that water moves into cells by osmosis. The cells most at risk are _____, because their swelling can cause _____.",
+    "choices": [
+      "neurons; cerebral edema",
+      "hepatocytes; ascites",
+      "kidney tubule cells; renal failure",
+      "cardiac muscle fibers; pulmonary edema"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-085",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Over-hydration is generally caused by _____ or _____.",
+    "choices": [
+      "renal insufficiency; extremely rapid fluid intake",
+      "prolonged severe diarrhea; repeated vomiting",
+      "diabetes insipidus; heavy sweating in hot weather",
+      "major hemorrhage; extensive severe burns"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-086",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Edema is the accumulation of fluid in _____, which may impair tissue function.",
+    "choices": [
+      "the interstitial space",
+      "the intracellular space",
+      "the blood plasma",
+      "the lymphatic vessels"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-087",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Fluid Homeostasis",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "One reason chronic liver disease causes edema is that _____.",
+    "choices": [
+      "plasma albumin falls, lowering plasma colloid osmotic pressure",
+      "plasma albumin rises, raising plasma colloid osmotic pressure",
+      "capillary blood pressure falls, so less fluid is filtered",
+      "lymphatic vessels return fluid to the blood faster"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-088",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In body fluids, glucose and urea are examples of _____.",
+    "choices": [
+      "nonelectrolytes",
+      "electrolytes",
+      "buffers",
+      "colloids"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-089",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Because NaCl separates into two ions in water, a 1 mmol/L NaCl solution has about twice the _____ of a 1 mmol/L glucose solution.",
+    "choices": [
+      "osmolarity",
+      "molarity",
+      "mass concentration",
+      "buffering capacity"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-090",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Ion concentrations are often given in milliequivalents per liter, which count charges rather than particles. A plasma calcium (Ca2+) level of 2.5 mmol/L is therefore _____.",
+    "choices": [
+      "5 mEq/L",
+      "2.5 mEq/L",
+      "1.25 mEq/L",
+      "10 mEq/L"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-091",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The only cation in the extracellular fluid which makes an important contribution to osmotic pressure is _____.",
+    "choices": [
+      "sodium",
+      "potassium",
+      "calcium",
+      "magnesium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-092",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Sodium is the main solute that sets the osmolarity of the ECF, so a rise in plasma sodium concentration makes body cells _____.",
+    "choices": [
+      "lose water and shrink",
+      "gain water and swell",
+      "gain sodium and swell",
+      "lose potassium and shrink"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-23-093",
+    "subject": "anatomy_physiology",
+    "topic": "fluids_and_acid-bases",
+    "subtopic": "Solute Concentration",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Because water follows sodium, a gain or loss of sodium in the body mainly changes the _____ rather than the plasma sodium concentration.",
+    "choices": [
+      "volume of the ECF",
+      "volume of the ICF",
+      "plasma potassium concentration",
+      "plasma osmolarity"
+    ],
+    "answer_index": 0
+  }
+]

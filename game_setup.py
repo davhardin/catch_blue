@@ -81,6 +81,7 @@ SUBJECT_TOPIC_ORDERS = {
         "digestive_system",
         "metabolism",
         "urinary_system",
+        "fluids_and_acid-bases",
     ),
 }
 

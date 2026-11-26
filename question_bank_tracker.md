@@ -1,6 +1,15 @@
 # Question Bank Tracker
 
-Last updated: 2026-11-26 — **urinary_system imported** through the agent
+Last updated: 2026-11-26 — **fluids_and_acid-bases imported** through the agent
+pipeline. David approved the final set 2026-11-26 with one change (F&E #59 now
+keys calcium; phosphate stays in the stem as context); 93 questions,
+`bio-anat-23-001`–`-093`. Claude C shortened one label to fit a 9×9 cell
+("Solute Concentrations" → "Solute Concentration"; loose end 39). Registered in
+`SUBJECT_TOPIC_ORDERS` and the scroll-bar test at David's request; suite 559
+green.
+Final set, decision log and approval request are in
+`question_sources/Claude_C_Final_Review/` (local only). Bank total now 2,965.
+Previous status, 2026-11-26 — **urinary_system imported** through the agent
 pipeline. David approved the final set 2026-11-26 with two changes (#147,
 #149 and #162 removed after his Martini check; New #10 kept as Claude B wrote
 it); 141 questions, `bio-anat-22-001`–`-141`. Registered in
@@ -39,7 +48,7 @@ Questions.md`, `Anson Vol.1 - unreviewed.md`, and the Vol. 2 set:
 | Source | License | Status |
 |---|---|---|
 | Anson *3600+ Review Questions*, Vol. 1 (5th ed.) | CC BY-SA 3.0 | **Import complete.** All 1,870 questions audited (2026-08-31) → David vetted all 14 topics → 1,595 imported 2026-09-01. Remaining: the 177-question edit pile in `Anson Vol.1 - unreviewed.md` (David's rewrites). |
-| Anson *3600+ Review Questions*, Vol. 2 (3rd ed.) | CC BY-SA 3.0 | **Import in progress.** All 1,884 questions audited (2026-09-08) → `question_recommendations_part2.md` (1,594 REC / 273 EDIT / 17 NO). David has vetted 6 of 11 topics (blood → digestive_system) in `Anson Vol.2 Final Questions.md` → 1,040 imported (656 on 2026-09-09, +155 respiratory_system on 2026-09-11, +229 digestive_system on 2026-09-14) via `anson_import2.py`. **+128 metabolism on 2026-11-25 and +141 urinary_system on 2026-11-26, both via the agent pipeline** (not `anson_import2.py`; the pipeline reviews the audit's Recommended-with-Edits entries itself, so neither topic adds to the edit pile). 1,309 imported in all (1,297 after the 2026-09-14 removals). **Still to vet:** fluids_and_acid-bases (in the pipeline: Claude A and B done 2026-11-26), reproductive_system, development_and_inheritance (the audit is done for all of them). Edit pile for the 6 earlier topics: 145 entries (see loose ends). |
+| Anson *3600+ Review Questions*, Vol. 2 (3rd ed.) | CC BY-SA 3.0 | **Import in progress.** All 1,884 questions audited (2026-09-08) → `question_recommendations_part2.md` (1,594 REC / 273 EDIT / 17 NO). David has vetted 6 of 11 topics (blood → digestive_system) in `Anson Vol.2 Final Questions.md` → 1,040 imported (656 on 2026-09-09, +155 respiratory_system on 2026-09-11, +229 digestive_system on 2026-09-14) via `anson_import2.py`. **+128 metabolism on 2026-11-25, +141 urinary_system and +93 fluids_and_acid-bases on 2026-11-26, all via the agent pipeline** (not `anson_import2.py`; the pipeline reviews the audit's Recommended-with-Edits entries itself, so none of these topics adds to the edit pile). 1,402 imported in all (1,390 after the 2026-09-14 removals). **Still to vet:** reproductive_system, development_and_inheritance (the audit is done for all of them). Edit pile for the 6 earlier topics: 145 entries (see loose ends). |
 | OpenStax *A&P 2e* review questions (ch. 1–4+) | CC BY-NC-SA 4.0 | **Not started.** Maps section-for-section onto existing subtopics. Educator account (free instructor test bank) not yet applied for. |
 | OpenStax *A&P 2e* critical-thinking questions | CC BY-NC-SA 4.0 | **Not started.** Raw material for the difficulty-3 tier; needs MCQ-ification. |
 | OER Commons question banks (OpenStax-aligned) | varies per item | **Not started.** Needs a free account; check each item's license. |
@@ -63,8 +72,8 @@ efferent), each listed in natural order with the key second.
 
 Id prefixes continue the Vol. 1 numbering in topic-plan order: 15 blood,
 16 heart, 17 blood_vessels, 18 lymphatic_and_immune_system, 19
-respiratory_system, 20 digestive_system, 21 metabolism, 22 urinary_system. The
-next Vol. 2 topics should take 23 fluids_and_acid-bases, 24
+respiratory_system, 20 digestive_system, 21 metabolism, 22 urinary_system, 23
+fluids_and_acid-bases. The next Vol. 2 topics should take 24
 reproductive_system, 25 development_and_inheritance.
 
 | Topic | Qs | Tiers 1 / 2 / 3 | Subtopics (imported count) | Anson vetted |
@@ -91,13 +100,13 @@ reproductive_system, 25 development_and_inheritance.
 | digestive_system | 228 | 93 / 107 / 28 | Accessory Digestive Organs (51), Chemical Digestion (17), Digestive System Functions (36), Large Intestine (18), Oral Cavity (22), Pharynx and Esophagus (15), Small Intestine (30), Stomach (40) | ✅ Vol. 2 |
 | metabolism | 128 | 91 / 33 / 4 | Absorptive vs Postabsorptive States (6), Carbohydrate Metabolism (26), Catabolism vs Anabolism (4), Lipid Metabolism (19), Metabolic Rate (14), Nutrition & Normal Functioning (44), Protein Metabolism (15) | ✅ Vol. 2 (agent pipeline, approved 2026-11-25) |
 | urinary_system | 141 | 106 / 33 / 2 | Aging: Urinary System (4), Kidney Anatomy (36), Renal Physiology (68), Urinary Reflexes (9), Urinary System Function (24) | ✅ Vol. 2 (agent pipeline, approved 2026-11-26) |
-| fluids_and_acid-bases | 0 | — | *(plan: 6 subtopics)* | ⏳ audited, not vetted |
+| fluids_and_acid-bases | 93 | 54 / 36 / 3 | Acid-Base Balance (25), Aging: Fluids & Electrolytes (4), Disorders of Acid-Base Balance (18), Electrolyte Balance (21), Fluid Homeostasis (19), Solute Concentration (6) | ✅ Vol. 2 (agent pipeline, approved 2026-11-26) |
 | reproductive_system | 0 | — | *(plan: 6 subtopics)* | ⏳ audited, not vetted |
 | development_and_inheritance | 0 | — | *(plan: 6 subtopics)* | ⏳ audited, not vetted |
 
-**Bank total as of 2026-11-26: 2,872 questions** (1,575 Vol. 1 after
-removals + 1,297 Vol. 2: 1,028 after the 2026-09-14 quality pass removed 12,
-plus 128 metabolism and 141 urinary_system).
+**Bank total as of 2026-11-26: 2,965 questions** (1,575 Vol. 1 after
+removals + 1,390 Vol. 2: 1,028 after the 2026-09-14 quality pass removed 12,
+plus 128 metabolism, 141 urinary_system and 93 fluids_and_acid-bases).
 
 **Tier thinness (M7.e success check):** every topic has tier-1 and tier-2
 questions. `chemical_foundations` and `tissues` have **no tier-3**
@@ -194,7 +203,8 @@ Cells"; the four macromolecule subtopics → "Macromolecules").
 Items 1–9 came out of the 2026-09-09 import of the first four topics; items
 10–13 from the 2026-09-11 respiratory_system import; items 14–20 from the
 2026-09-14 digestive_system import; items 21–29 from the 2026-11-25 metabolism
-import and items 30–37 from the 2026-11-26 urinary_system import (agent
+import, items 30–37 from the 2026-11-26 urinary_system import and items
+38–45 from the 2026-11-26 fluids_and_acid-bases import (agent
 pipeline, not `anson_import2.py`). `anson_import2.py` reproduces the run
 (`--write` regenerates every listed JSON file from the audit + vetting file,
 so fix things at the source and rerun). **Since 2026-09-14 pass
@@ -389,9 +399,9 @@ difficulty grades that a full regeneration would reset to 1.
     - the ureter wall's three layers (#140; #143 covers only the bladder wall);
     - the first-urge volume, the urethra length ratio and the incontinence types
       (David's removals).
-34. **Plan-file label (local only):** `question_sources/anat_phys_topics_plan.md`
-    still lists "Kidneys: Gross Anatomy"; the shipped label is "Kidney Anatomy"
-    (David's rename, 2026-11-25). Only David edits the plan file.
+34. ~~**Plan-file label (local only):**~~ — DONE 2026-11-26 by Claude C at
+    David's request: `question_sources/anat_phys_topics_plan.md` now lists
+    "Kidney Anatomy" (David's rename, 2026-11-25).
 35. **Fluids carryover: superseded.** Claude B's urinary review listed fluids
     audit entries that are near-duplicates of urinary items (pH #24, #29, #50;
     F&E #18, #30, #39, #41, #52, #58), recorded in
@@ -408,3 +418,71 @@ difficulty grades that a full regeneration would reset to 1.
 37. **Tier skew, urinary_system:** 106 / 33 / 2 (75% / 23% / 1%), against the
     bank's 48 / 44 / 9. Kidney Anatomy is 35 of 36 tier 1. Tier 3 is #86b
     (`bio-anat-22-067`) and New #8 (`-108`). No grades were inflated.
+38. ~~**Topic menu order and scroll-bar constants (game and test code),
+    fluids_and_acid-bases:**~~ — DONE 2026-11-26 by Claude C at David's request:
+    `"fluids_and_acid-bases"` appended after `"urinary_system"` in
+    `SUBJECT_TOPIC_ORDERS`; `tests/test_scroll_bar.py` set to `ROWS = 24` and
+    780 = (24 − 9) × 52 in both places (docstring now "24 rows (All plus 23
+    topics)"). Suite 559 green. No display alias needed (item 39). The next
+    topic needs the same scroll-bar edit (25 rows, 832).
+39. **Label shortened for fit, fluids_and_acid-bases:** "Solute Concentrations"
+    failed the 9×9 label-fit test in both themes ("Concentrations" is 82 px
+    wide; a cell holds 76). Claude C shipped it as "Solute Concentration",
+    which fits at every size. To restore the plural, add a compact alias in
+    `COMPACT_SUBTOPIC_DISPLAY_NAMES` (e.g. "Solutes") and revert the `subtopic`
+    field of `bio-anat-23-088`–`-093`.
+40. ~~**Plan file and brief (local only), fluids_and_acid-bases:**~~ — DONE
+    2026-11-26 by Claude C at David's request: `anat_phys_topics_plan.md` now
+    lists "Aging: Fluids & Electrolytes" and "Solute Concentration";
+    `agent_briefs/project_context.md` §4 gives 23 files / 2,965 questions (tiers
+    1,495 / 1,235 / 235) and §6 gives 2,915 four-choice items.
+41. **Thin subtopics, fluids_and_acid-bases:** Aging: Fluids & Electrolytes (4:
+    F&E #1, #2, #24 and the original New #1, `bio-anat-23-029`) and Solute
+    Concentration (6) are above the floor of 3 but below the target of 8. The
+    aging subtopic has no acid–base item: every draft on weaker renal
+    compensation risked a second answer.
+42. **Martini checks, fluids_and_acid-bases (open).** Each key rests on a
+    standard reference, but OpenStax does not state it or differs:
+    - `-007` (pH #9a): phosphate as the main non-protein buffer inside cells;
+    - `-008` (pH #9b): hemoglobin as the main buffer protein of whole blood;
+    - `-016`/`-017` (pH #21, #25): lungs "several minutes", kidneys "up to several
+      days" (OpenStax: minutes; hours to days);
+    - `-022` (pH #31): H+ secretion stops at a urine pH of about 4.5 (not in OpenStax);
+    - `-055` (F&E #48): acidosis shifts K+ out of cells;
+    - `-057` (F&E #50): the kidneys conserve K+ poorly;
+    - `-059` (F&E #52): excess aldosterone → metabolic alkalosis (Merck: "a
+      hypokalemic alkalosis");
+    - `-062` (F&E #56): Ca2+ reabsorption up, phosphate down, stated as a rule
+      (true under PTH; calcitriol raises both);
+    - `-068` (F&E #64): the transport maximum caps plasma phosphate (overflow);
+    - `-069` (F&E #3): ICF about 2/3, ECF about 1/3;
+    - `-076`/`-077` (F&E #22, #23): thirst relieved early from the mouth and
+      stomach, so athletes under-drink;
+    - `-078` (F&E #25): minimum urine about 500 mL a day (OpenStax: about 0.47 L);
+    - `-079` (F&E #26): obligatory loss = insensible + minimal urine (some texts
+      add fecal water);
+    - `-082` (F&E #31): ADH released via baroreceptors in the large arteries and
+      atria (OpenStax ties baroreceptors only to heart rate).
+    Settled: `-064` (F&E #59) now keys calcium (David, 2026-11-26).
+43. **Skips David may want to revisit, fluids_and_acid-bases (28):** Claude A's 27
+    and Claude C's 1 (pH #29, a duplicate of `bio-anat-22-103`), with reasons, are
+    in the approval request. Facts that left the topic with them:
+    - the share of daily water loss by route (F&E #15, #16; textbook-dependent);
+    - progesterone's sodium-losing effect (F&E #43) and glucocorticoids' GFR
+      effect (F&E #44);
+    - a group name for the minor ECF fluids (F&E #5);
+    - the earliest sign of dehydration (F&E #29);
+    - hypochloremia (F&E #62);
+    - the acidosis/acidemia distinction (pH #4, David's decision).
+44. **Uncovered OpenStax objectives, fluids_and_acid-bases:**
+    - protein channels and solute movement (26.1);
+    - the definition of dehydration (asked only through its causes, 26.2);
+    - chloride and phosphate disorders (26.3);
+    - aldosterone's effect on body water, asked directly (26.3);
+    - "the most powerful buffer system" (26.4; left to `bio-anat-02-066` and
+      `19-038`);
+    - aging and acid–base balance.
+45. **Tier skew, fluids_and_acid-bases:** 54 / 36 / 3 (58% / 39% / 3%), against the
+    bank's 48 / 44 / 9. Acid-Base Balance is 22 of 25 tier 1 (buffer chemistry).
+    Tier 3 is the mixed-disorder case (`bio-anat-23-037`) and the two blood-gas
+    items (`-046`, `-047`). No grades were inflated.
