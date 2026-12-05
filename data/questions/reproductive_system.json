@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "bio-anat-24-001",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Aging: Reproductive System",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The menstrual cycle does not continue throughout a woman's life: it generally stops in middle age, in a process or condition called _____.",
+    "choices": [
+      "menopause",
+      "menarche",
+      "andropause",
+      "puberty"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-002",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Aging: Reproductive System",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Menopause occurs mainly because _____.",
+    "choices": [
+      "the ovaries run out of follicles",
+      "the pituitary runs out of FSH and LH",
+      "the hypothalamus stops releasing GnRH",
+      "the endometrium loses its estrogen receptors"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-003",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Aging: Reproductive System",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "A woman's blood test shows a low estradiol level together with a high FSH level. This combination fits _____.",
+    "choices": [
+      "menopause",
+      "early pregnancy",
+      "the days just before ovulation",
+      "a loss of GnRH release"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-004",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Aging: Reproductive System",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Women stop ovulating at menopause. In aging men, by comparison, sperm production usually _____.",
+    "choices": [
+      "falls slowly but goes on into old age",
+      "stops abruptly at about age 50",
+      "falls slowly and ends by about age 65",
+      "stays the same throughout life"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-005",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "ANS & Reproduction",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "During ejaculation, sympathetic signals make the reproductive ducts and accessory glands contract, emptying sperm and glandular secretions into the _____, where all of them mix to form semen.",
+    "choices": [
+      "urethra",
+      "seminal vesicles",
+      "urinary bladder",
+      "ductus deferens"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-006",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "ANS & Reproduction",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "When parasympathetic signals start an erection, the arterioles supplying the erectile tissue _____, and the veins that drain the tissue are _____.",
+    "choices": [
+      "dilate; compressed",
+      "dilate; widened",
+      "constrict; compressed",
+      "constrict; widened"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-007",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "ANS & Reproduction",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During erection, nerve endings in the erectile tissue release _____, which relaxes the smooth muscle of the penile arterioles.",
+    "choices": [
+      "nitric oxide",
+      "norepinephrine",
+      "angiotensin II",
+      "histamine"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-008",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Before birth, _____ in the fetal ovary multiply by mitosis and then enter meiosis I, becoming the _____ that fill the ovarian cortex.",
+    "choices": [
+      "oogonia; primary oocytes",
+      "oogonia; secondary oocytes",
+      "primary oocytes; secondary oocytes",
+      "primary oocytes; oogonia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-009",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Primary oocytes remain arrested in _____ from before birth until shortly before ovulation; only a few hundred ever resume meiosis.",
+    "choices": [
+      "prophase I",
+      "metaphase II",
+      "prophase II",
+      "anaphase I"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-010",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each primary oocyte, surrounded by a single layer of flat follicle cells, forms a(n) _____.",
+    "choices": [
+      "primordial follicle",
+      "primary follicle",
+      "secondary follicle",
+      "tertiary follicle"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-011",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As a primordial follicle becomes a primary follicle, the flat support cells around the oocyte become _____; these support cells are the _____ cells.",
+    "choices": [
+      "cuboidal; granulosa",
+      "cuboidal; theca",
+      "columnar; granulosa",
+      "columnar; theca"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-012",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each cycle, several follicles begin to develop, but usually only one becomes dominant and ovulates; the others _____.",
+    "choices": [
+      "break down and are resorbed",
+      "ovulate in the next cycle",
+      "return to the primordial stage",
+      "stay dormant until menopause"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-013",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During follicle development, a glycoprotein coat, the _____, forms around the oocyte, and cells from the surrounding stroma form an outer layer, the _____.",
+    "choices": [
+      "zona pellucida; theca",
+      "corona radiata; theca",
+      "zona pellucida; cumulus",
+      "corona radiata; cumulus"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-014",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As a follicle grows, fluid collects inside it and merges into one large cavity, the _____; the oocyte stays to one side, inside a mound of _____ cells.",
+    "choices": [
+      "antrum; granulosa",
+      "antrum; theca",
+      "cumulus; granulosa",
+      "cumulus; theca"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-015",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Ovarian follicles which have matured to the _____ stage are quite large, and cause the ovary to look like a small bag of marbles.",
+    "choices": [
+      "tertiary follicle",
+      "secondary follicle",
+      "primary follicle",
+      "corpus luteum"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-016",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "At ovulation, the follicle releases a _____, still surrounded by a layer of granulosa cells called the _____.",
+    "choices": [
+      "secondary oocyte; corona radiata",
+      "primary oocyte; corona radiata",
+      "secondary oocyte; theca",
+      "primary oocyte; theca"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-017",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The first polar body forms when the oocyte completes _____, and it receives _____ of the cytoplasm.",
+    "choices": [
+      "meiosis I; very little",
+      "meiosis II; very little",
+      "meiosis I; about half",
+      "meiosis II; about half"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-018",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The rupture of a tertiary follicle and release of its secondary oocyte is called _____.",
+    "choices": [
+      "ovulation",
+      "menstruation",
+      "fertilization",
+      "implantation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-019",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Oogenesis",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A secondary oocyte stays arrested in _____ and completes meiosis only if a sperm enters it, producing the ovum and the _____.",
+    "choices": [
+      "metaphase II; second polar body",
+      "metaphase II; first polar body",
+      "prophase I; second polar body",
+      "prophase I; first polar body"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-020",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In males, LH stimulates the _____ to secrete _____.",
+    "choices": [
+      "interstitial cells; testosterone",
+      "sustentacular cells; testosterone",
+      "interstitial cells; inhibin",
+      "sustentacular cells; inhibin"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-021",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When sperm production is high, Sertoli (sustentacular) cells release inhibin, which lowers FSH secretion by acting mainly on the _____.",
+    "choices": [
+      "anterior pituitary",
+      "posterior pituitary",
+      "hypothalamus",
+      "spermatogonia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-022",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In adults, the menstrual cycle averages about _____ days, and day 1 of the cycle is the first day of _____.",
+    "choices": [
+      "28; menstrual bleeding",
+      "28; ovulation",
+      "14; menstrual bleeding",
+      "14; ovulation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-023",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After ovulation, the cells left behind in the ruptured follicle enlarge and form the _____, an endocrine gland that secretes mainly progesterone.",
+    "choices": [
+      "corpus luteum",
+      "corpus albicans",
+      "tertiary follicle",
+      "atretic follicle"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-024",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "If pregnancy does not occur, the corpus luteum lasts about _____ and then degenerates into the _____.",
+    "choices": [
+      "12 days; corpus albicans",
+      "12 days; atretic follicle",
+      "3 months; corpus albicans",
+      "3 months; atretic follicle"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-025",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the ovarian cycle, the days before ovulation make up the _____ phase, and the days after it make up the _____ phase.",
+    "choices": [
+      "follicular; luteal",
+      "luteal; follicular",
+      "proliferative; secretory",
+      "secretory; proliferative"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-026",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Menses, the phase in which the stratum functionalis is shed, usually lasts _____.",
+    "choices": [
+      "2 to 7 days",
+      "12 to 24 hours",
+      "10 to 14 days",
+      "21 to 32 days"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-027",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "As ovarian follicles grow during the first half of the cycle, they secrete rising amounts of _____, and the endometrium responds by _____.",
+    "choices": [
+      "estrogens; growing thicker",
+      "progesterone; growing thicker",
+      "estrogens; secreting glycogen-rich fluid",
+      "progesterone; secreting glycogen-rich fluid"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-028",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The phase of the uterine cycle in which the stratum functionalis regrows after menses is the _____ phase.",
+    "choices": [
+      "proliferative",
+      "secretory",
+      "follicular",
+      "luteal"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-029",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "After ovulation, _____ from the corpus luteum converts the stratum functionalis into a _____ lining that can support an embryo.",
+    "choices": [
+      "progesterone; secretory",
+      "estrogen; secretory",
+      "progesterone; proliferative",
+      "estrogen; proliferative"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-030",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the secretory phase, the _____ enlarge and secrete a glycogen-rich fluid that can nourish an embryo before it implants.",
+    "choices": [
+      "uterine glands",
+      "spiral arteries",
+      "cervical glands",
+      "greater vestibular glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-031",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "If pregnancy does not occur, the corpus luteum degrades and progesterone levels fall. Without progesterone, the _____ (which supply blood to the endometrium) spasm, and the _____ dies and detaches.",
+    "choices": [
+      "spiral arteries; stratum functionalis",
+      "spiral arteries; stratum basalis",
+      "straight arteries; stratum functionalis",
+      "straight arteries; stratum basalis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-032",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "The growth of ovarian follicles at the start of each cycle is directly stimulated by _____, released from the _____.",
+    "choices": [
+      "FSH; anterior pituitary",
+      "FSH; hypothalamus",
+      "GnRH; anterior pituitary",
+      "GnRH; hypothalamus"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-033",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After ovulation, the conversion of the cells of the ruptured follicle into the corpus luteum is stimulated by _____.",
+    "choices": [
+      "LH",
+      "FSH",
+      "GnRH",
+      "progesterone"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-034",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the follicular phase, FSH stimulates the follicles to grow, and _____ stimulates their granulosa and theca cells to produce estradiol.",
+    "choices": [
+      "LH",
+      "GnRH",
+      "inhibin",
+      "progesterone"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-035",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A sustained high level of _____ from the dominant follicle switches the anterior pituitary from negative to positive feedback, producing the LH surge that triggers _____.",
+    "choices": [
+      "estrogen; ovulation",
+      "progesterone; ovulation",
+      "estrogen; menstruation",
+      "progesterone; menstruation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-036",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After ovulation, the corpus luteum secretes _____, a hormone that selectively suppresses FSH release by the anterior pituitary.",
+    "choices": [
+      "inhibin",
+      "relaxin",
+      "hCG",
+      "oxytocin"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-037",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The first menstrual period, which in the United States comes at an average age of about 12.75 years, is called _____.",
+    "choices": [
+      "menarche",
+      "menopause",
+      "puberty",
+      "ovulation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-038",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In girls at puberty, the widening of the pelvis and the deposition of fat in the breasts and hips are stimulated mainly by _____.",
+    "choices": [
+      "estrogen",
+      "progesterone",
+      "testosterone",
+      "growth hormone"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-039",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "Large doses of testosterone taken to build muscle tend to shrink the testes and lower sperm production, because the extra testosterone _____.",
+    "choices": [
+      "suppresses GnRH, LH and FSH release by negative feedback",
+      "raises FSH release, which exhausts the sustentacular cells",
+      "is converted to DHT, which damages the seminiferous tubules",
+      "blocks the ductus deferens, so sperm back up and die"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-040",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Hormones",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Birth control pills supply a steady dose of an estrogen and a progestin. They prevent ovulation mainly because they _____.",
+    "choices": [
+      "suppress FSH and LH, so no LH surge occurs",
+      "thicken cervical mucus, so sperm cannot pass",
+      "thin the endometrium, so an embryo cannot implant",
+      "destroy the follicles stored in the ovaries"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-041",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In males, the primary sex organs (gonads), which produce the sperm, are the _____.",
+    "choices": [
+      "testes",
+      "seminal vesicles",
+      "epididymides",
+      "bulbourethral glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-042",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The testes develop inside the abdominopelvic cavity and, before birth, come to rest in the _____, because sperm production needs a temperature _____ than core body temperature.",
+    "choices": [
+      "scrotum; lower",
+      "scrotum; higher",
+      "inguinal canal; lower",
+      "inguinal canal; higher"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-043",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "In cold conditions, the _____ muscle pulls the testes closer to the body, and the dartos muscle wrinkles the scrotal skin, _____ its surface area.",
+    "choices": [
+      "cremaster; reducing",
+      "cremaster; increasing",
+      "bulbospongiosus; reducing",
+      "bulbospongiosus; increasing"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-044",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the testes, sustentacular cells lie _____ the seminiferous tubules, and interstitial cells lie _____ the tubules.",
+    "choices": [
+      "within; between",
+      "between; within",
+      "within; within",
+      "between; between"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-045",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The fibrous capsule of each testis, the _____, sends inward extensions (septa) that divide the testis into several hundred _____.",
+    "choices": [
+      "tunica albuginea; lobules",
+      "tunica vaginalis; lobules",
+      "tunica albuginea; seminiferous tubules",
+      "tunica vaginalis; seminiferous tubules"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-046",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The tunica vaginalis, which partly surrounds each testis, is a _____ membrane.",
+    "choices": [
+      "serous",
+      "mucous",
+      "synovial",
+      "cutaneous"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-047",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "From the seminiferous tubules, sperm pass through the straight tubules and the rete testis, and then leave the testis through the _____.",
+    "choices": [
+      "efferent ductules",
+      "ductus deferens",
+      "ejaculatory ducts",
+      "spermatic cord"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-048",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The efferent ductules empty into the _____ of the epididymis, the comma-shaped organ on the back of each testis.",
+    "choices": [
+      "head",
+      "body",
+      "tail",
+      "ampulla"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-049",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As sperm pass slowly through the long, coiled duct of the epididymis, they _____.",
+    "choices": [
+      "complete their maturation",
+      "complete meiosis II",
+      "grow their flagella",
+      "become haploid"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-050",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "From the epididymis, sperm travel through the _____, which joins the duct of the seminal vesicle to form the _____.",
+    "choices": [
+      "ductus deferens; ejaculatory duct",
+      "ductus deferens; prostatic urethra",
+      "efferent ductule; ejaculatory duct",
+      "efferent ductule; prostatic urethra"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-051",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Until ejaculation, mature sperm are stored mainly in the _____ and the _____.",
+    "choices": [
+      "tail of the epididymis; ductus deferens",
+      "head of the epididymis; rete testis",
+      "seminiferous tubules; efferent ductules",
+      "seminal vesicles; prostatic urethra"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-052",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The ductus deferens, blood vessels, lymphatic vessels and nerves pass to and from each testis inside the _____, which enters the abdominopelvic cavity through the _____.",
+    "choices": [
+      "spermatic cord; inguinal canal",
+      "spermatic cord; femoral canal",
+      "tunica vaginalis; inguinal canal",
+      "tunica vaginalis; femoral canal"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-053",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "In the spermatic cord, warm arterial blood flowing toward the testis is cooled by venous blood flowing away from it. This arrangement is an example of _____.",
+    "choices": [
+      "countercurrent heat exchange",
+      "countercurrent multiplication",
+      "countertransport",
+      "evaporative cooling"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-054",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When the male becomes sexually aroused, peristaltic contractions conduct sperm to the _____, the widest part of the ductus deferens.",
+    "choices": [
+      "ampulla",
+      "ejaculatory duct",
+      "tail of the epididymis",
+      "seminal vesicle"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-055",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "About 60 percent of the volume of semen is fluid from the _____, located behind the urinary bladder.",
+    "choices": [
+      "seminal vesicles",
+      "prostate",
+      "bulbourethral glands",
+      "epididymides"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-056",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In semen, the fructose that sperm use to make ATP comes from the _____, and a thin, milky secretion comes from the _____.",
+    "choices": [
+      "seminal vesicles; prostate",
+      "prostate; seminal vesicles",
+      "prostate; bulbourethral glands",
+      "bulbourethral glands; seminal vesicles"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-057",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Before ejaculation, a clear mucus from the _____ lubricates the urethra and neutralizes traces of acidic urine.",
+    "choices": [
+      "bulbourethral glands",
+      "seminal vesicles",
+      "prostate",
+      "greater vestibular glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-058",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The seminal vesicles, prostate and bulbourethral glands are together called the _____.",
+    "choices": [
+      "accessory glands",
+      "gonads",
+      "endocrine glands",
+      "external genitalia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-059",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The part of the penis that anchors it to the pubic arch and the perineum is the _____.",
+    "choices": [
+      "root",
+      "shaft",
+      "glans",
+      "prepuce"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-060",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The bulk of the penis consists of three long columns of _____.",
+    "choices": [
+      "erectile tissue",
+      "skeletal muscle",
+      "dense connective tissue",
+      "adipose tissue"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-061",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The urethra runs through the _____, which expands at the tip of the penis to form the _____.",
+    "choices": [
+      "corpus spongiosum; glans",
+      "corpus cavernosum; glans",
+      "corpus spongiosum; prepuce",
+      "corpus cavernosum; prepuce"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-062",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The fold of skin over the glans penis, the part removed in circumcision, is the _____; in females, the corresponding fold covers the _____.",
+    "choices": [
+      "prepuce; clitoris",
+      "prepuce; vaginal opening",
+      "frenulum; clitoris",
+      "frenulum; vaginal opening"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-063",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The ovaries lie within the _____, one on each side of the uterus.",
+    "choices": [
+      "pelvic cavity",
+      "abdominal cavity",
+      "retroperitoneal space",
+      "inguinal canal"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-064",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The uterus, uterine tubes and ovaries are held in place by the _____, a fold of the peritoneum. The part of this fold that anchors the ovary is the _____.",
+    "choices": [
+      "broad ligament; mesovarium",
+      "broad ligament; mesosalpinx",
+      "round ligament; mesovarium",
+      "round ligament; mesosalpinx"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-065",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each ovary is attached to the pelvic wall by the _____, which carries the ovarian blood vessels, and to the uterus by the _____.",
+    "choices": [
+      "suspensory ligament; ovarian ligament",
+      "ovarian ligament; suspensory ligament",
+      "ovarian ligament; round ligament",
+      "round ligament; suspensory ligament"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-066",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each ovary is enclosed by a dense connective tissue capsule called the _____.",
+    "choices": [
+      "tunica albuginea",
+      "tunica vaginalis",
+      "perimetrium",
+      "mesovarium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-067",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the ovary, the blood vessels and nerves lie mainly in the _____, while the developing follicles lie in the _____.",
+    "choices": [
+      "medulla; cortex",
+      "cortex; medulla",
+      "medulla; medulla",
+      "cortex; cortex"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-068",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The end of the uterine tube nearest the ovary, the _____, is fringed with fingerlike projections called _____.",
+    "choices": [
+      "infundibulum; fimbriae",
+      "infundibulum; villi",
+      "isthmus; fimbriae",
+      "isthmus; villi"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-069",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Beating _____ on the fimbriae and the lining of the uterine tube create currents that draw the oocyte into the tube.",
+    "choices": [
+      "cilia",
+      "microvilli",
+      "flagella",
+      "stereocilia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-070",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The longest region of the uterine tube is the wide _____; it is here that the sperm and oocyte usually meet.",
+    "choices": [
+      "ampulla",
+      "isthmus",
+      "infundibulum",
+      "fundus"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-071",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Besides ciliary currents, the oocyte is moved along the uterine tube by _____.",
+    "choices": [
+      "contractions of smooth muscle in its wall",
+      "sweeping movements of the fimbriae",
+      "contractions of skeletal muscle in its wall",
+      "pressure from fluid secreted by the ovary"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-072",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The uterine tube is held in place by the _____, a division of the broad ligament.",
+    "choices": [
+      "mesosalpinx",
+      "mesovarium",
+      "mesometrium",
+      "mesentery"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-073",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The rounded part of the uterus above the openings of the uterine tubes is the _____, and the large central region below it is the _____.",
+    "choices": [
+      "fundus; body",
+      "body; fundus",
+      "cervix; fundus",
+      "body; cervix"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-074",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The _____ ligaments of the uterus run forward through the inguinal canals and end in the labia majora.",
+    "choices": [
+      "round",
+      "broad",
+      "uterosacral",
+      "suspensory"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-075",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The outer serous layer of the uterine wall is the _____, and the inner lining, which thickens and is shed in each cycle, is the _____.",
+    "choices": [
+      "perimetrium; endometrium",
+      "endometrium; perimetrium",
+      "myometrium; perimetrium",
+      "endometrium; myometrium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-076",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The _____ of the uterus is a small, donut-shaped gateway, closed by mucus to protect the uterus until ovulation makes conception possible.",
+    "choices": [
+      "cervix",
+      "fundus",
+      "isthmus",
+      "fornix"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-077",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The layer of the endometrium nearest the lumen, the _____, thickens and is shed in each cycle; after menses, it regrows from the _____.",
+    "choices": [
+      "stratum functionalis; stratum basalis",
+      "stratum basalis; stratum functionalis",
+      "stratum functionalis; myometrium",
+      "stratum basalis; myometrium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-078",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The vaginal wall has three layers: an inner _____, a middle layer of smooth muscle, and an outer fibrous _____.",
+    "choices": [
+      "mucosa; adventitia",
+      "adventitia; serosa",
+      "serosa; mucosa",
+      "adventitia; mucosa"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-079",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The acidic pH of the vagina, which discourages the growth of pathogens, is maintained mainly by _____.",
+    "choices": [
+      "lactic acid from resident bacteria",
+      "mucus secreted by the cervix",
+      "acidic fluid from the vestibular glands",
+      "hydrochloric acid from the vaginal wall"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-080",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A thin fold of mucosa, the _____, may partly close off the vaginal opening.",
+    "choices": [
+      "hymen",
+      "prepuce",
+      "frenulum",
+      "fornix"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-081",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The upper end of the vagina extends upward to surround the cervix, forming a recess called the _____.",
+    "choices": [
+      "vaginal fornix",
+      "vaginal vestibule",
+      "uterine isthmus",
+      "hymen"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-082",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The vestibule is bordered on each side by the thin, hairless _____, which lie inside the thicker, fat-filled _____.",
+    "choices": [
+      "labia minora; labia majora",
+      "labia majora; labia minora",
+      "labia minora; mons pubis",
+      "labia majora; mons pubis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-083",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Like the penis, the clitoris contains a pair of erectile columns. Each of these columns is a(n) _____.",
+    "choices": [
+      "corpus cavernosum",
+      "corpus spongiosum",
+      "corpus albicans",
+      "tunica albuginea"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-084",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "On each side of the vaginal opening lies a mass of erectile tissue that corresponds to the male's corpus spongiosum. Each mass is a(n) _____.",
+    "choices": [
+      "vestibular bulb",
+      "corpus cavernosum",
+      "greater vestibular gland",
+      "crus of the clitoris"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-085",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During arousal, mucus that lubricates the vaginal opening is secreted by the _____, which correspond to the male bulbourethral glands.",
+    "choices": [
+      "greater vestibular glands",
+      "cervical glands",
+      "sebaceous glands",
+      "areolar glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-086",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The region of the perineum between the vagina and the anus, which may tear or be cut during childbirth, is called the _____.",
+    "choices": [
+      "clinical perineum",
+      "urogenital triangle",
+      "anal triangle",
+      "mons pubis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-087",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The rounded pad of fat anterior to the labia majora, which becomes covered with hair in adolescence, is the _____.",
+    "choices": [
+      "mons pubis",
+      "vestibule",
+      "clinical perineum",
+      "prepuce"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-088",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Taken together, the external female genitalia are often referred to as the _____.",
+    "choices": [
+      "vulva",
+      "vestibule",
+      "perineum",
+      "mons pubis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-089",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Outside of lactation, the size of a breast depends mainly on its amount of _____.",
+    "choices": [
+      "adipose tissue",
+      "glandular tissue",
+      "skeletal muscle",
+      "lymphatic tissue"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-090",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each mammary gland consists of cone-shaped _____; the point of each cone lies within the nipple, where milk from each is secreted through its own _____ duct.",
+    "choices": [
+      "lobes; lactiferous",
+      "lobules; lactiferous",
+      "lobes; areolar",
+      "lobules; areolar"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-091",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Milk is made in clusters of secretory sacs, the _____, inside the lobules of the mammary gland.",
+    "choices": [
+      "alveoli",
+      "lactiferous sinuses",
+      "lactiferous ducts",
+      "areolar glands"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-092",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The mammary glands are surrounded by adipose tissue and held in place by a netlike set of ligaments called the _____. (Over time, the weight of the breasts can cause these ligaments to permanently stretch.)",
+    "choices": [
+      "suspensory ligaments",
+      "round ligaments",
+      "broad ligaments",
+      "inguinal ligaments"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-093",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Reproductive Structures",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "A vasectomy cuts and ties each ductus deferens. Afterward, the volume of semen a man ejaculates _____.",
+    "choices": [
+      "changes little, because the accessory glands still add their fluids",
+      "falls by half, because the seminal vesicles are cut off",
+      "falls to almost nothing, because sperm make up most of the semen",
+      "rises, because sperm back up and add to the fluid"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-094",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Meiosis consists of _____ cell divisions after _____ round(s) of DNA replication.",
+    "choices": [
+      "two; one",
+      "two; two",
+      "one; one",
+      "one; two"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-095",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Compared with the cell that begins meiosis, each cell that meiosis produces has _____ the number of chromosomes.",
+    "choices": [
+      "half",
+      "one quarter",
+      "the same",
+      "twice"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-096",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Two chromosomes in a single cell that carry genes for the same traits, one inherited from each parent, are _____.",
+    "choices": [
+      "homologous chromosomes",
+      "sister chromatids",
+      "alleles",
+      "tetrads"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-097",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "_____ cells contain both members of each homologous pair; in humans, such cells have _____ chromosomes.",
+    "choices": [
+      "Diploid; 46",
+      "Diploid; 23",
+      "Haploid; 46",
+      "Haploid; 23"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-098",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In meiosis I, the _____ separate; in meiosis II, the _____ separate.",
+    "choices": [
+      "homologous chromosomes; sister chromatids",
+      "sister chromatids; homologous chromosomes",
+      "homologous chromosomes; homologous chromosomes",
+      "sister chromatids; sister chromatids"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-099",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Early in meiosis I, each pair of homologous chromosomes lines up side by side, forming a(n) _____; this pairing is called _____.",
+    "choices": [
+      "tetrad; synapsis",
+      "tetrad; crossing over",
+      "dyad; synapsis",
+      "dyad; crossing over"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-100",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During synapsis, homologous chromosomes can swap matching segments, a process called _____ that increases genetic variation among gametes.",
+    "choices": [
+      "crossing over",
+      "independent assortment",
+      "nondisjunction",
+      "DNA replication"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-101",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Synapsis and crossing over occur during _____ of meiosis.",
+    "choices": [
+      "prophase I",
+      "prophase II",
+      "metaphase I",
+      "anaphase I"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-102",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Within the testes, sperm production, or _____, takes place in the _____.",
+    "choices": [
+      "spermatogenesis; seminiferous tubules",
+      "spermiogenesis; seminiferous tubules",
+      "spermatogenesis; epididymis",
+      "spermiogenesis; epididymis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-103",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the formation of sperm, each cell division brings the sperm-to-be closer to the _____ of the _____.",
+    "choices": [
+      "lumen; seminiferous tubule",
+      "basement membrane; seminiferous tubule",
+      "lumen; epididymis",
+      "basement membrane; epididymis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-104",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The cells which are farthest from the lumen, and which divide only by mitosis, are the _____.",
+    "choices": [
+      "spermatogonia",
+      "primary spermatocytes",
+      "spermatids",
+      "sustentacular cells"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-105",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After puberty, each division of a spermatogonium gives one cell that stays at the basement membrane as a stem cell and one that is pushed toward the lumen. When that second cell is ready to begin meiosis, it is called a(n) _____.",
+    "choices": [
+      "primary spermatocyte",
+      "secondary spermatocyte",
+      "spermatid",
+      "spermatogonium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-106",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Each primary spermatocyte completes meiosis to produce four _____, haploid cells that have the right chromosomes but not yet the shape of sperm.",
+    "choices": [
+      "spermatids",
+      "secondary spermatocytes",
+      "spermatogonia",
+      "polar bodies"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-107",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The process in which spermatids are remodeled into sperm cells, each with a head, midpiece and tail, is called _____.",
+    "choices": [
+      "spermiogenesis",
+      "spermatogenesis",
+      "capacitation",
+      "meiosis II"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-108",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Spermatogonia, their daughter cells, primary spermatocytes, and spermatids are all (as a group) called _____.",
+    "choices": [
+      "spermatogenic cells",
+      "sustentacular cells",
+      "interstitial cells",
+      "spermatozoa"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-109",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Sperm released into the lumen of the seminiferous tubules look fully formed, but they cannot yet _____.",
+    "choices": [
+      "swim on their own",
+      "make ATP",
+      "carry a haploid nucleus",
+      "form an acrosome"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-110",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In a sperm cell, the mitochondria that power swimming are packed into the _____, and the nucleus lies in the _____.",
+    "choices": [
+      "midpiece; head",
+      "tail; head",
+      "midpiece; acrosome",
+      "tail; acrosome"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-111",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "At the tip of the sperm head is the _____, a vesicle of enzymes that help the sperm digest its way through the layers around the oocyte.",
+    "choices": [
+      "acrosome",
+      "peroxisome",
+      "centriole",
+      "midpiece"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-112",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Tight junctions between neighboring _____ cells form the blood–testis barrier, which shields developing sperm from the immune system.",
+    "choices": [
+      "sustentacular",
+      "interstitial",
+      "endothelial",
+      "spermatogenic"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-24-113",
+    "subject": "anatomy_physiology",
+    "topic": "reproductive_system",
+    "subtopic": "Sperm",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "_____ surround the spermatids and immature sperm until they are released into the lumen of the seminiferous tubule; they provide them with nutrition, guide their movements, and secrete the testicular fluid which provides nutrients and growth signals.",
+    "choices": [
+      "Sustentacular (Sertoli) cells",
+      "Interstitial (Leydig) cells",
+      "Granulosa cells",
+      "Spermatogonia"
+    ],
+    "answer_index": 0
+  }
+]
