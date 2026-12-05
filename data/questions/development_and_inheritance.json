@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "bio-anat-25-001",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The process of giving birth, which normally follows about 38 weeks of development after fertilization, is called _____.",
+    "choices": [
+      "parturition",
+      "gestation",
+      "involution",
+      "quickening"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-002",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the last weeks of pregnancy, rising estrogen stimulates myometrial cells to form _____, and counters progesterone's inhibition of _____.",
+    "choices": [
+      "oxytocin receptors; uterine contractions",
+      "oxytocin receptors; milk production",
+      "prolactin receptors; uterine contractions",
+      "prolactin receptors; milk production"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-003",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As birth approaches, most fetuses settle into a position with the _____.",
+    "choices": [
+      "head down, toward the cervix",
+      "buttocks down, toward the cervix",
+      "feet down, toward the cervix",
+      "body lying sideways across the uterus"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-004",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During labor, the main stimulus for the posterior pituitary to release more oxytocin is _____; the stronger contractions that follow repeat the stimulus in a positive feedback loop.",
+    "choices": [
+      "stretching of the cervix",
+      "the fall in progesterone",
+      "rupture of the amniotic sac",
+      "the rise in fetal cortisol"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-005",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In order, the three stages of labor are the _____, _____ and _____ stages.",
+    "choices": [
+      "dilation; expulsion; placental",
+      "expulsion; dilation; placental",
+      "engagement; crowning; afterbirth",
+      "latent; active; transition"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-006",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The first stage of labor lasts from the onset of regular contractions until _____.",
+    "choices": [
+      "the cervix is fully dilated",
+      "the amniotic sac ruptures",
+      "the infant's head crowns",
+      "the infant is delivered"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-007",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Rupture of the amniotic sac, which usually happens late in the dilation stage, is commonly called _____.",
+    "choices": [
+      "water breaking",
+      "bloody show",
+      "lightening",
+      "crowning"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-008",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Early in the dilation stage of labor, uterine contractions generally occur _____.",
+    "choices": [
+      "every 15 to 30 minutes",
+      "every 1 to 2 minutes",
+      "every 2 to 3 hours",
+      "every 30 to 60 seconds"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-009",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The dilation stage of labor varies greatly in length, but it typically lasts _____.",
+    "choices": [
+      "6 to 12 hours",
+      "30 minutes to 2 hours",
+      "15 to 30 minutes",
+      "2 to 3 days"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-010",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When the buttocks or feet, rather than the head, are positioned to be delivered first, the fetus is in a(n) _____ presentation.",
+    "choices": [
+      "breech",
+      "cephalic",
+      "transverse",
+      "face"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-011",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Delivery of an infant through an incision in the abdominal wall and uterus is called a(n) _____.",
+    "choices": [
+      "cesarean section",
+      "episiotomy",
+      "hysterectomy",
+      "forceps delivery"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-012",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the last weeks of pregnancy, the fetus settles lower into the mother's pelvis. This is called _____.",
+    "choices": [
+      "lightening",
+      "effacement",
+      "bloody show",
+      "false labor"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-013",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the expulsion stage of labor, uterine contractions last about 1 minute and generally occur _____.",
+    "choices": [
+      "every 2 to 3 minutes",
+      "every 15 to 30 minutes",
+      "every 2 to 3 hours",
+      "every 8 to 10 minutes"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-014",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The expulsion stage of labor is typically _____ in length.",
+    "choices": [
+      "30 minutes to 2 hours",
+      "6 to 12 hours",
+      "2 to 5 minutes",
+      "12 to 24 hours"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-015",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During delivery, a clinician may cut the perineum and the back wall of the vagina to enlarge the opening for the infant's head. This cut is called a(n) _____.",
+    "choices": [
+      "episiotomy",
+      "perineal tear",
+      "cesarean section",
+      "forceps delivery"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-016",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Childbirth",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The placental stage of labor, from the birth of the infant to the delivery of the placenta, normally lasts _____.",
+    "choices": [
+      "5 to 30 minutes",
+      "30 minutes to 2 hours",
+      "6 to 12 hours",
+      "1 to 2 days"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-017",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "If two follicles release oocytes in the same cycle and both are fertilized, the result is _____.",
+    "choices": [
+      "fraternal twins",
+      "identical twins",
+      "conjoined twins",
+      "a triploid zygote"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-018",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Of the hundreds of millions of sperm in an ejaculate, millions are killed by the _____ of the vagina, and many more are blocked by thick mucus in the _____.",
+    "choices": [
+      "acidity; cervix",
+      "acidity; uterine tube",
+      "alkalinity; cervix",
+      "alkalinity; uterine tube"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-019",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After ovulation, a secondary oocyte remains capable of being fertilized for about _____.",
+    "choices": [
+      "12 to 24 hours",
+      "3 to 5 days",
+      "1 to 2 weeks",
+      "1 to 2 hours"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-020",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The acrosomes of sperm cannot rupture until the sperm have been exposed for several hours to fluids in the vagina, uterus and uterine tubes. This preparation of the sperm is called _____.",
+    "choices": [
+      "capacitation",
+      "acrosomal reaction",
+      "spermiogenesis",
+      "cortical reaction"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-021",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Receptors on the sperm head bind to proteins of the zona pellucida. This binding triggers the _____, which causes the _____.",
+    "choices": [
+      "acrosomal reaction; release of digestive enzymes",
+      "cortical reaction; release of cortical granules",
+      "capacitation; loss of the acrosome",
+      "oocyte activation; completion of meiosis II"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-022",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "To block polyspermy, calcium released inside the oocyte triggers exocytosis of granules whose enzymes destroy the zona pellucida's sperm receptors. This response is called the _____.",
+    "choices": [
+      "cortical reaction",
+      "acrosomal reaction",
+      "capacitation",
+      "spermiogenesis"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-023",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Fertilization",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Once the male and female pronuclei fuse into a single diploid nucleus, the fertilized egg is called a(n) _____.",
+    "choices": [
+      "zygote",
+      "morula",
+      "blastocyst",
+      "blastomere"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-024",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Different versions of a gene at the same locus on homologous chromosomes are called _____, and a person with two identical versions is _____ for that gene.",
+    "choices": [
+      "alleles; homozygous",
+      "alleles; heterozygous",
+      "autosomes; homozygous",
+      "autosomes; heterozygous"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-025",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A person's complete genetic makeup is the _____, while the traits that are actually expressed make up the _____.",
+    "choices": [
+      "genotype; phenotype",
+      "phenotype; genotype",
+      "karyotype; genotype",
+      "phenotype; karyotype"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-026",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Of the 23 pairs of chromosomes in a normal human karyotype, 22 pairs are _____, and one pair is the sex chromosomes.",
+    "choices": [
+      "autosomes",
+      "alleles",
+      "sister chromatids",
+      "gametes"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-027",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Cystic fibrosis is an autosomal recessive disorder. If both parents are unaffected carriers, the chance that any one of their children will have cystic fibrosis is _____.",
+    "choices": [
+      "25%",
+      "50%",
+      "75%",
+      "0%"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-028",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Huntington's disease is caused by an autosomal dominant allele. If one parent is heterozygous and the other does not carry the allele, the chance that any one of their children will inherit the disease is _____.",
+    "choices": [
+      "50%",
+      "25%",
+      "100%",
+      "0%"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-029",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "Hemophilia A is an X-linked recessive disorder. A woman who is a carrier and a man who is unaffected have children. Each son has a _____ chance of having hemophilia, and each daughter a _____ chance.",
+    "choices": [
+      "50%; 0%",
+      "25%; 25%",
+      "50%; 50%",
+      "0%; 50%"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-030",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "X-linked recessive disorders such as red-green color blindness are much more common in males, because a male _____.",
+    "choices": [
+      "has no second X chromosome to mask the allele",
+      "receives his only X chromosome from his father",
+      "carries a second copy of the allele on his Y chromosome",
+      "inherits X-linked alleles from both of his parents"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-031",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A person with type AB blood has both A and B antigens on their red blood cells, because the IA and IB alleles are _____.",
+    "choices": [
+      "codominant",
+      "incompletely dominant",
+      "recessive",
+      "X-linked"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-032",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "prompt": "A father with genotype IA i (type A blood) and a mother with genotype IB i (type B blood) can have children with _____.",
+    "choices": [
+      "any of the four ABO blood types",
+      "type AB blood only",
+      "type A or type B blood only",
+      "type A, B or AB blood, but not type O"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-033",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A child of a parent homozygous for curly hair and a parent homozygous for straight hair has wavy hair, a phenotype intermediate between the two. This pattern is called _____.",
+    "choices": [
+      "incomplete dominance",
+      "codominance",
+      "complete dominance",
+      "X-linked inheritance"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-034",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Down syndrome usually results from _____ during meiosis, which leaves a gamete with an extra copy of chromosome 21.",
+    "choices": [
+      "nondisjunction",
+      "crossing over",
+      "independent assortment",
+      "a point mutation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-035",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Genetics & Inheritance",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A child's genetic sex is set at fertilization by the sex chromosome that the sperm carries. A father therefore passes his X chromosome to _____.",
+    "choices": [
+      "all of his daughters and none of his sons",
+      "all of his sons and none of his daughters",
+      "half of his daughters and half of his sons",
+      "all of his children, sons and daughters"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-036",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the uterus, the blastocyst must hatch from the _____ before it can implant.",
+    "choices": [
+      "zona pellucida",
+      "corona radiata",
+      "chorion",
+      "amnion"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-037",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Implantation begins about a week after fertilization, when the blastocyst attaches to and burrows into _____.",
+    "choices": [
+      "the endometrium of the uterine body",
+      "the myometrium of the uterine body",
+      "the lining of the cervix",
+      "the lining of the uterine tube"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-038",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "To prevent menstruation, the trophoblast of the early embryo secretes _____, which keeps the corpus luteum producing progesterone until the placenta can take over.",
+    "choices": [
+      "human chorionic gonadotropin (hCG)",
+      "luteinizing hormone (LH)",
+      "human placental lactogen (hPL)",
+      "follicle-stimulating hormone (FSH)"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-039",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Rising levels of hCG, estrogen and progesterone are linked to an unpleasant effect that is common in the first trimester: _____.",
+    "choices": [
+      "morning sickness",
+      "lordosis",
+      "leg cramps",
+      "stretch marks"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-040",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "The placenta keeps maternal and fetal blood separate, but it does not shield the fetus from alcohol or nicotine, because these lipid-soluble substances _____.",
+    "choices": [
+      "cross it by simple diffusion, like respiratory gases",
+      "cross it by facilitated diffusion, like glucose",
+      "are actively transported across it, like amino acids",
+      "are carried across it by receptors, like antibodies"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-041",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After implantation, the trophoblast develops into the _____, the outermost of the four embryonic membranes.",
+    "choices": [
+      "chorion",
+      "amnion",
+      "yolk sac",
+      "allantois"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-042",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "As implantation begins, the outer trophoblast cells fuse into a multinucleate layer, the _____, which digests endometrial tissue and anchors the embryo.",
+    "choices": [
+      "syncytiotrophoblast",
+      "cytotrophoblast",
+      "inner cell mass",
+      "decidua"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-043",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The placenta has a fetal part, formed by the _____, and a maternal part, formed by the _____.",
+    "choices": [
+      "chorionic villi; endometrium",
+      "chorionic villi; myometrium",
+      "inner cell mass; endometrium",
+      "inner cell mass; myometrium"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-044",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The placenta becomes fully functional at about the end of the _____ month after fertilization.",
+    "choices": [
+      "3rd",
+      "1st",
+      "6th",
+      "8th"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-045",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The umbilical cord, which connects the embryo to the placenta, normally contains _____.",
+    "choices": [
+      "two arteries and one vein",
+      "one artery and two veins",
+      "two arteries and two veins",
+      "one artery and one vein"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-046",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the second week, the inner cell mass becomes a flat embryonic disc lying between two fluid-filled sacs: the _____ on its dorsal side and the _____ on its ventral side.",
+    "choices": [
+      "amnion; yolk sac",
+      "yolk sac; amnion",
+      "chorion; amnion",
+      "yolk sac; chorion"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-047",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The _____ is a fluid-filled sac that surrounds and cushions the embryo and fetus; by late pregnancy, much of its fluid comes from fetal urine.",
+    "choices": [
+      "amnion",
+      "chorion",
+      "yolk sac",
+      "allantois"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-048",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The embryo's first blood cells, and the primordial germ cells that later become oogonia or spermatogonia, both first appear in the wall of the _____.",
+    "choices": [
+      "yolk sac",
+      "liver",
+      "allantois",
+      "red bone marrow"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-049",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A small outpocketing of the yolk sac, the _____, helps form the umbilical cord, and its base becomes part of the _____.",
+    "choices": [
+      "allantois; urinary bladder",
+      "allantois; kidney",
+      "amnion; urinary bladder",
+      "amnion; kidney"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-050",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Clinicians usually date a pregnancy from _____, whereas embryologists count the age of the embryo or fetus from _____.",
+    "choices": [
+      "the last menstrual period; fertilization",
+      "fertilization; the last menstrual period",
+      "implantation; the last menstrual period",
+      "fertilization; implantation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-051",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "As the uterus enlarges, a pregnant woman's center of gravity shifts forward, and she often develops an exaggerated _____.",
+    "choices": [
+      "lumbar curvature (lordosis)",
+      "thoracic curvature (kyphosis)",
+      "lateral curvature (scoliosis)",
+      "sacral curvature"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-052",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Constipation is common during pregnancy, partly because rising _____ relaxes smooth muscle in the GI tract and slows peristalsis.",
+    "choices": [
+      "progesterone",
+      "oxytocin",
+      "prolactin",
+      "hCG"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-053",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Upward pressure of the abdominal organs against the diaphragm as pregnancy reaches its final stages causes many women to suffer from _____.",
+    "choices": [
+      "dyspnea",
+      "apnea",
+      "hyperpnea",
+      "eupnea"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-054",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In preparation for birth, the hormone _____ softens the pubic symphysis and the pelvic ligaments, widening the birth canal.",
+    "choices": [
+      "relaxin",
+      "oxytocin",
+      "progesterone",
+      "prolactin"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-055",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "During pregnancy, the mother's blood volume rises substantially, and her _____ rises with it.",
+    "choices": [
+      "cardiac output",
+      "hematocrit",
+      "peripheral resistance",
+      "blood viscosity"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-056",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During pregnancy, estrogen stimulates growth of the mammary _____, while progesterone stimulates development of the _____.",
+    "choices": [
+      "ducts; alveoli",
+      "alveoli; ducts",
+      "alveoli; lactiferous sinuses",
+      "lactiferous sinuses; ducts"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-057",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Gestation",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During pregnancy, estrogen and melanocyte-stimulating hormone darken the areolae and often produce a dark line on the abdomen from the navel to the pubis, the _____.",
+    "choices": [
+      "linea nigra",
+      "linea alba",
+      "linea semilunaris",
+      "chloasma"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-058",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The neonatal period, the first stage of postnatal development, covers about the first _____ of life outside the uterus.",
+    "choices": [
+      "month",
+      "24 hours",
+      "week",
+      "year"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-059",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "When gas exchange through the placenta stops at birth, the newborn's blood _____, and this triggers the first breath.",
+    "choices": [
+      "carbon dioxide rises and pH falls",
+      "carbon dioxide falls and pH rises",
+      "oxygen rises and carbon dioxide falls",
+      "oxygen and carbon dioxide both fall"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-060",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "At 1 and 5 minutes after birth, the Apgar score rates a newborn's heart rate, respiratory effort, muscle tone, reflex response and _____.",
+    "choices": [
+      "skin color",
+      "body temperature",
+      "blood glucose",
+      "birth weight"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-061",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After birth, the umbilical vein closes and fibroses, becoming the _____.",
+    "choices": [
+      "ligamentum teres",
+      "ligamentum venosum",
+      "ligamentum arteriosum",
+      "medial umbilical ligament"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-062",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "After the first breaths, blood flow through the lungs rises sharply and placental blood no longer returns to the heart. As a result, left atrial pressure _____ and right atrial pressure _____, pressing the flap over the foramen ovale shut.",
+    "choices": [
+      "rises; falls",
+      "falls; rises",
+      "rises; rises",
+      "falls; falls"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-063",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After birth, the ductus arteriosus constricts and closes, mainly in response to the _____ in the newborn's blood.",
+    "choices": [
+      "rise in oxygen",
+      "fall in oxygen",
+      "rise in carbon dioxide",
+      "fall in pH"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-064",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "After birth, a mother's baseline prolactin level falls, yet milk production continues for months as long as the infant nurses often, because each feeding _____.",
+    "choices": [
+      "triggers a surge of prolactin",
+      "lowers estrogen and progesterone further",
+      "suppresses oxytocin release",
+      "suppresses prolactin release"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-065",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Prolactin is secreted throughout pregnancy, but milk production stays low until, after delivery of the placenta, the levels of _____ fall.",
+    "choices": [
+      "estrogen and progesterone",
+      "oxytocin and prolactin",
+      "FSH and LH",
+      "cortisol and insulin"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-066",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "When an infant nurses, a hormone from the posterior pituitary makes the myoepithelial cells around the mammary alveoli contract, squeezing milk into the ducts. This response is called the _____ reflex.",
+    "choices": [
+      "let-down",
+      "prolactin",
+      "suckling",
+      "rooting"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-067",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "For the first few days after birth, the breasts secrete _____ instead of mature milk. This fluid is rich in protein, vitamin A and protective antibodies, which escape digestion in the newborn's stomach.",
+    "choices": [
+      "colostrum",
+      "foremilk",
+      "hindmilk",
+      "lochia"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-068",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "Frequent breastfeeding tends to delay _____ after childbirth.",
+    "choices": [
+      "the return of ovarian cycles",
+      "involution of the uterus",
+      "loss of the fat stored during pregnancy",
+      "the fall in blood volume"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-069",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A newborn's first stools consist of _____, a dark, sticky material formed in the fetal gut from swallowed amniotic fluid, shed cells and bile.",
+    "choices": [
+      "meconium",
+      "colostrum",
+      "lochia",
+      "vernix caseosa"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-070",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A newborn cannot shiver effectively, so it produces heat mainly by nonshivering thermogenesis in _____, which is concentrated over the back, chest and shoulders.",
+    "choices": [
+      "brown adipose tissue",
+      "white adipose tissue",
+      "skeletal muscle",
+      "the liver"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-071",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Postnatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During a single feeding, the first milk released is watery and rich in lactose; the milk released toward the end of the feeding, called _____, is richer in fat.",
+    "choices": [
+      "hindmilk",
+      "foremilk",
+      "colostrum",
+      "transitional milk"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-072",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After fertilization in the uterine tube, the dividing embryo takes about _____ to reach the uterus, where it continues to develop until it implants.",
+    "choices": [
+      "3 to 4 days",
+      "30 minutes to 2 hours",
+      "12 to 24 hours",
+      "2 to 3 weeks"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-073",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "After fertilization, the zygote divides repeatedly. By about day 3 it is a solid ball of about 16 cells called the _____, and a few days later, once a fluid-filled cavity forms inside it, it is called the _____.",
+    "choices": [
+      "morula; blastocyst",
+      "blastocyst; morula",
+      "blastocyst; gastrula",
+      "gastrula; morula"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-074",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the first days after fertilization, the zygote divides repeatedly without growing between divisions, so a blastocyst of about 100 cells is no larger than the zygote was. These divisions are called _____.",
+    "choices": [
+      "cleavage",
+      "gastrulation",
+      "meiosis",
+      "blastulation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-075",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The single layer of cells forming the outer wall of the blastocyst is the _____.",
+    "choices": [
+      "trophoblast",
+      "inner cell mass",
+      "chorion",
+      "zona pellucida"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-076",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Embryonic stem cells, which are pluripotent and can form any tissue of the body, come from the blastocyst's _____.",
+    "choices": [
+      "inner cell mass",
+      "trophoblast",
+      "yolk sac",
+      "chorion"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-077",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "The trophoblast forms the placenta and fetal membranes, while the inner cell mass forms the embryo. If the inner cell mass splits in two, the result is _____.",
+    "choices": [
+      "identical twins that share a placenta",
+      "identical twins with separate placentas",
+      "fraternal twins that share a placenta",
+      "fraternal twins with separate placentas"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-078",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The formation of the three germ layers (ectoderm, mesoderm and endoderm) from cells of the _____ is called _____.",
+    "choices": [
+      "inner cell mass; gastrulation",
+      "trophoblast; gastrulation",
+      "inner cell mass; neurulation",
+      "trophoblast; neurulation"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-079",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The brain and spinal cord begin to form around the fourth week after fertilization, in a process called _____.",
+    "choices": [
+      "neurulation",
+      "gastrulation",
+      "blastulation",
+      "cleavage"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-080",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "A rudimentary circulatory system and a beating heart first appear at about the start of the _____ week after fertilization.",
+    "choices": [
+      "4th",
+      "2nd",
+      "8th",
+      "12th"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-081",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Organogenesis is the formation of organs and organ systems; all organ systems first become recognizable during the _____.",
+    "choices": [
+      "embryonic period",
+      "fetal period",
+      "pre-embryonic period",
+      "neonatal period"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-082",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The developing human is first called a fetus at the start of the _____ week after fertilization.",
+    "choices": [
+      "9th",
+      "3rd",
+      "13th",
+      "20th"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-083",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "The point in development at which a fetus could survive outside the uterus, given intensive medical care, is called _____.",
+    "choices": [
+      "viability",
+      "quickening",
+      "lightening",
+      "engagement"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-084",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Agents such as alcohol and certain medications, which cause birth defects when they reach the embryo or fetus, are called _____.",
+    "choices": [
+      "teratogens",
+      "carcinogens",
+      "mutagens",
+      "pathogens"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-085",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In the last months before birth, the fetal lungs make increasing amounts of _____, which will allow them to inflate, and the fetus stores _____ for energy and insulation.",
+    "choices": [
+      "surfactant; subcutaneous fat",
+      "surfactant; glycogen",
+      "mucus; subcutaneous fat",
+      "mucus; glycogen"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-086",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "prompt": "A drug that disrupted the germ layer that forms the epidermis during week 3 would most likely also disrupt development of internal organs such as the _____.",
+    "choices": [
+      "brain and spinal cord",
+      "heart and blood vessels",
+      "liver and pancreas",
+      "kidneys and ureters"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-087",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "During the fourth week, the flat embryonic disc folds into a C-shaped body, and part of the yolk sac is enclosed within it to form the primitive _____.",
+    "choices": [
+      "gut",
+      "heart tube",
+      "neural tube",
+      "notochord"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-088",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "Whether an embryo's bipotential gonads develop into testes or ovaries is decided mainly by _____.",
+    "choices": [
+      "the SRY gene on the Y chromosome",
+      "the number of X chromosomes present",
+      "testosterone from the mother's adrenal glands",
+      "estrogen made by the placenta"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-089",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In a female embryo, the Müllerian (paramesonephric) ducts develop into the _____.",
+    "choices": [
+      "uterus and uterine tubes",
+      "ovaries",
+      "epididymis and ductus deferens",
+      "urinary bladder and urethra"
+    ],
+    "answer_index": 0
+  },
+  {
+    "id": "bio-anat-25-090",
+    "subject": "anatomy_physiology",
+    "topic": "development_and_inheritance",
+    "subtopic": "Prenatal Development",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "prompt": "In a male embryo, testosterone preserves the _____ ducts; in a female embryo, the lack of testosterone lets these ducts _____.",
+    "choices": [
+      "Wolffian; degenerate",
+      "Müllerian; degenerate",
+      "Wolffian; form the uterine tubes",
+      "Müllerian; form the uterine tubes"
+    ],
+    "answer_index": 0
+  }
+]

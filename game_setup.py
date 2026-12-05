@@ -83,6 +83,7 @@ SUBJECT_TOPIC_ORDERS = {
         "urinary_system",
         "fluids_and_acid-bases",
         "reproductive_system",
+        "development_and_inheritance",
     ),
 }
 

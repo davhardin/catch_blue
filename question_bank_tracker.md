@@ -1,6 +1,16 @@
 # Question Bank Tracker
 
-Last updated: 2026-12-05 — **reproductive_system imported** through the agent
+Last updated: 2026-12-05 — **development_and_inheritance imported** through
+the agent pipeline, the last Vol. 2 topic. David approved the final set
+2026-12-05 with changes: R #9, #6, #58 and #51 removed; R #19 keeps
+"pluripotent"; R #68 keys OpenStax's "lightening"; R #71 (crowning, not an
+OpenStax term) replaced by an OpenStax episiotomy item (N #20, `-015`); R #84
+kept as written. 90 questions, `bio-anat-25-001`–`-090`. Registered in
+`SUBJECT_TOPIC_ORDERS` and the scroll-bar test at David's request (loose end
+53); the suite was not rerun after registration.
+Final set, decision log and approval request are in
+`question_sources/Claude_C_Final_Review/` (local only). Bank total now 3,168.
+Previous status, 2026-12-05 — **reproductive_system imported** through the agent
 pipeline. David approved the final set 2026-12-05 with changes: M #25, #26,
 #36, #52 and #56 removed (content OpenStax does not cover); F #55, #41 and #59
 follow OpenStax; F #18 and #21 say "tertiary follicle"; F #52 keys "vaginal
@@ -57,7 +67,7 @@ Questions.md`, `Anson Vol.1 - unreviewed.md`, and the Vol. 2 set:
 | Source | License | Status |
 |---|---|---|
 | Anson *3600+ Review Questions*, Vol. 1 (5th ed.) | CC BY-SA 3.0 | **Import complete.** All 1,870 questions audited (2026-08-31) → David vetted all 14 topics → 1,595 imported 2026-09-01. Remaining: the 177-question edit pile in `Anson Vol.1 - unreviewed.md` (David's rewrites). |
-| Anson *3600+ Review Questions*, Vol. 2 (3rd ed.) | CC BY-SA 3.0 | **Import in progress.** All 1,884 questions audited (2026-09-08) → `question_recommendations_part2.md` (1,594 REC / 273 EDIT / 17 NO). David has vetted 6 of 11 topics (blood → digestive_system) in `Anson Vol.2 Final Questions.md` → 1,040 imported (656 on 2026-09-09, +155 respiratory_system on 2026-09-11, +229 digestive_system on 2026-09-14) via `anson_import2.py`. **+128 metabolism on 2026-11-25, +141 urinary_system and +93 fluids_and_acid-bases on 2026-11-26, +113 reproductive_system on 2026-12-05, all via the agent pipeline** (not `anson_import2.py`; the pipeline reviews the audit's Recommended-with-Edits entries itself, so none of these topics adds to the edit pile). 1,515 imported in all (1,503 after the 2026-09-14 removals). **Still to vet:** development_and_inheritance (audited; in the pipeline, Claude C done 2026-11-26 and awaiting David's approval). Edit pile for the 6 earlier topics: 145 entries (see loose ends). |
+| Anson *3600+ Review Questions*, Vol. 2 (3rd ed.) | CC BY-SA 3.0 | **Import complete** (2026-12-05). All 1,884 questions audited (2026-09-08) → `question_recommendations_part2.md` (1,594 REC / 273 EDIT / 17 NO). David has vetted 6 of 11 topics (blood → digestive_system) in `Anson Vol.2 Final Questions.md` → 1,040 imported (656 on 2026-09-09, +155 respiratory_system on 2026-09-11, +229 digestive_system on 2026-09-14) via `anson_import2.py`. **+128 metabolism on 2026-11-25, +141 urinary_system and +93 fluids_and_acid-bases on 2026-11-26, +113 reproductive_system and +90 development_and_inheritance on 2026-12-05, all via the agent pipeline** (not `anson_import2.py`; the pipeline reviews the audit's Recommended-with-Edits entries itself, so none of these topics adds to the edit pile). 1,605 imported in all (1,593 after the 2026-09-14 removals). All 11 topics are now imported. Edit pile for the 6 earlier topics: 145 entries (see loose ends). |
 | OpenStax *A&P 2e* review questions (ch. 1–4+) | CC BY-NC-SA 4.0 | **Not started.** Maps section-for-section onto existing subtopics. Educator account (free instructor test bank) not yet applied for. |
 | OpenStax *A&P 2e* critical-thinking questions | CC BY-NC-SA 4.0 | **Not started.** Raw material for the difficulty-3 tier; needs MCQ-ification. |
 | OER Commons question banks (OpenStax-aligned) | varies per item | **Not started.** Needs a free account; check each item's license. |
@@ -82,8 +92,8 @@ efferent), each listed in natural order with the key second.
 Id prefixes continue the Vol. 1 numbering in topic-plan order: 15 blood,
 16 heart, 17 blood_vessels, 18 lymphatic_and_immune_system, 19
 respiratory_system, 20 digestive_system, 21 metabolism, 22 urinary_system, 23
-fluids_and_acid-bases, 24 reproductive_system. The next Vol. 2 topic should
-take 25 development_and_inheritance.
+fluids_and_acid-bases, 24 reproductive_system, 25 development_and_inheritance
+(the last Vol. 2 topic).
 
 | Topic | Qs | Tiers 1 / 2 / 3 | Subtopics (imported count) | Anson vetted |
 |---|---|---|---|---|
@@ -111,12 +121,13 @@ take 25 development_and_inheritance.
 | urinary_system | 141 | 106 / 33 / 2 | Aging: Urinary System (4), Kidney Anatomy (36), Renal Physiology (68), Urinary Reflexes (9), Urinary System Function (24) | ✅ Vol. 2 (agent pipeline, approved 2026-11-26) |
 | fluids_and_acid-bases | 93 | 54 / 36 / 3 | Acid-Base Balance (25), Aging: Fluids & Electrolytes (4), Disorders of Acid-Base Balance (18), Electrolyte Balance (21), Fluid Homeostasis (19), Solute Concentration (6) | ✅ Vol. 2 (agent pipeline, approved 2026-11-26) |
 | reproductive_system | 113 | 100 / 10 / 3 | Aging: Reproductive System (4), ANS & Reproduction (3), Oogenesis (12), Reproductive Hormones (21), Reproductive Structures (53), Sperm (20) | ✅ Vol. 2 (agent pipeline, approved 2026-12-05) |
-| development_and_inheritance | 0 | — | *(plan: 6 subtopics)* | ⏳ audited, not vetted |
+| development_and_inheritance | 90 | 73 / 15 / 2 | Childbirth (16), Fertilization (7), Genetics & Inheritance (12), Gestation (22), Postnatal Development (14), Prenatal Development (19) | ✅ Vol. 2 (agent pipeline, approved 2026-12-05) |
 
-**Bank total as of 2026-12-05: 3,078 questions** (1,575 Vol. 1 after
-removals + 1,503 Vol. 2: 1,028 after the 2026-09-14 quality pass removed 12,
-plus 128 metabolism, 141 urinary_system, 93 fluids_and_acid-bases and 113
-reproductive_system).
+**Bank total as of 2026-12-05: 3,168 questions** (1,575 Vol. 1 after
+removals + 1,593 Vol. 2: 1,028 after the 2026-09-14 quality pass removed 12,
+plus 128 metabolism, 141 urinary_system, 93 fluids_and_acid-bases, 113
+reproductive_system and 90 development_and_inheritance). Tiers across the
+bank: 1,668 / 1,260 / 240.
 
 **Tier thinness (M7.e success check):** every topic has tier-1 and tier-2
 questions. `chemical_foundations` and `tissues` have **no tier-3**
@@ -214,8 +225,9 @@ Items 1–9 came out of the 2026-09-09 import of the first four topics; items
 10–13 from the 2026-09-11 respiratory_system import; items 14–20 from the
 2026-09-14 digestive_system import; items 21–29 from the 2026-11-25 metabolism
 import, items 30–37 from the 2026-11-26 urinary_system import, items
-38–45 from the 2026-11-26 fluids_and_acid-bases import and items 46–52 from
-the 2026-12-05 reproductive_system import (agent
+38–45 from the 2026-11-26 fluids_and_acid-bases import, items 46–52 from
+the 2026-12-05 reproductive_system import and items 53–60 from the 2026-12-05
+development_and_inheritance import (agent
 pipeline, not `anson_import2.py`). `anson_import2.py` reproduces the run
 (`--write` regenerates every listed JSON file from the audit + vetting file,
 so fix things at the source and rerun). **Since 2026-09-14 pass
@@ -506,14 +518,13 @@ difficulty grades that a full regeneration would reset to 1.
     expected registration failures. The popup-fit and label-fit tests pass at
     5×5, 7×7 and 9×9, so no display alias is needed. The next topic needs the
     same scroll-bar edit (26 rows, 884).
-47. **Briefs (local only), reproductive_system:** the plan-file labels were
-    renamed 2026-12-05 by Claude C at David's request ("Sperm", "ANS &
-    Reproduction", "Reproductive Hormones"); the brief counts are still open.
-    `agent_briefs/project_context.md` §4 still gives 23 files / 2,965 questions
-    (now 24 / 3,078, tiers 1,595 / 1,245 / 238) and §6 2,915 four-choice items
-    (now 3,028). `claude_c_final_review.md` steps 6–7 and the README still say
-    2,965 and "24 and 780 → 25 and 832"; the next topic's figures are 3,078
-    and "25 and 832 → 26 and 884".
+47. ~~**Plan file and briefs (local only), reproductive_system:**~~ — DONE
+    2026-12-05 by Claude C at David's request: `anat_phys_topics_plan.md` lists
+    "Sperm", "ANS & Reproduction" and "Reproductive Hormones";
+    `agent_briefs/project_context.md` §4 gives 24 files / 3,078 questions (tiers
+    1,595 / 1,245 / 238), §6 3,028 four-choice items and §8 a 52 / 40 / 8 tier
+    split; `claude_c_final_review.md` steps 6–7 and the README say 3,078 and
+    "25 and 832 → 26 and 884".
 48. **Thin subtopics, reproductive_system:** ANS & Reproduction is at the floor
     of 3 (`bio-anat-24-005`–`-007`: semen mixing in the urethra, the vascular
     events of erection, nitric oxide) after David removed M #25, #26 and #36 at
@@ -554,3 +565,79 @@ difficulty grades that a full regeneration would reset to 1.
     Structures is 50 of 53 tier 1) and stage sequences (Oogenesis and Sperm are
     all tier 1). Tier 3 is three originals: `-003` (hormones at menopause),
     `-039` (anabolic steroids) and `-093` (vasectomy). No grades were inflated.
+53. ~~**Topic menu order and scroll-bar constants (game and test code),
+    development_and_inheritance:**~~ — DONE 2026-12-05 by Claude C at David's
+    request: `"development_and_inheritance"` appended after
+    `"reproductive_system"` in `SUBJECT_TOPIC_ORDERS`; `tests/test_scroll_bar.py`
+    set to `ROWS = 26`, 884 = (26 − 9) × 52 at line 38 **and** in the `topics`
+    fixture (line 151, which had been left at 780 when reproductive_system was
+    registered, loose end 46), docstring "26 rows (All plus 25 topics)". The
+    suite was not rerun after registration (David's call). Before it: 551
+    passed with 8 errors from that fixture line before the JSON; 550 passed,
+    1 failed (`test_every_shipped_topic_has_a_configured_position`, expected)
+    and the same 8 errors after. The popup-fit and label-fit tests pass, so no
+    display alias is needed. A next topic needs 27 rows and 936 in both
+    places.
+54. **Plan file and briefs (local only), development_and_inheritance:**
+    `anat_phys_topics_plan.md` still says "Fetal Development" (David approved
+    "Prenatal Development" on 2026-11-26). `agent_briefs/project_context.md`
+    §4 gives 24 files / 3,078 questions (now 25 / 3,168, tiers 1,668 / 1,260 /
+    240), §6 3,028 four-choice items (now 3,118) and §8 a 52 / 40 / 8 tier split
+    (now 53 / 40 / 8). `claude_c_final_review.md` steps 6–7 and the README say
+    3,078 and "25 and 832 → 26 and 884"; a next topic would see 3,168 and "26
+    and 884 → 27 and 936". Claude C may not write these files.
+55. **Martini checks, development_and_inheritance: settled at approval**
+    (David, 2026-12-05). Ruled on: R #9, #6, #58 and #51 removed; R #19
+    (`-076`) keeps "pluripotent" (OpenStax calls the inner cell mass
+    "totipotent"); R #68 (`-012`) keys "lightening"; R #71 replaced by N #20
+    (`-015`, the episiotomy); R #84 (`-066`) kept with its "prolactin" reflex
+    distractor (not an OpenStax term). The rest of Claude C's list was approved
+    as written without individual rulings. If a Martini check is wanted later:
+    - `-008` (R #63): early-labor contractions every 15 to 30 minutes
+      (OpenStax: every 3 to 30);
+    - `-013`/`-014` (R #69, #70): expulsion-stage contractions every 2 to 3
+      minutes, lasting 30 minutes to 2 hours;
+    - `-009`/`-016` (R #64, #74): dilation stage 6 to 12 hours; placental
+      stage 5 to 30 minutes;
+    - `-044` (R #29): the placenta is fully functional at about the end of the
+      3rd month;
+    - `-019` (R #2): the oocyte is viable for 12 to 24 hours; `-001` (R #55):
+      38 weeks after fertilization;
+    - `-052` (R #48): progesterone relaxes GI smooth muscle; `-055` (R #54):
+      cardiac output rises; `-056` (R #80a): estrogen grows the ducts,
+      progesterone the alveoli;
+    - `-048` (R #36): primordial germ cells first appear in the wall of the
+      yolk sac; `-051` (R #47): lumbar lordosis;
+    - `-033` (N #10): wavy hair as incomplete dominance (OpenStax's example;
+      real hair texture is polygenic).
+56. **Non-OpenStax terms left as distractors, development_and_inheritance:**
+    David moved R #68 and R #71 to OpenStax terms, so "engagement" and
+    "crowning" are never keys. They remain as distractors in `-005` (R #60,
+    "engagement; crowning; afterbirth"), `-007` (R #62, "crowning") and `-083`
+    (R #44, "engagement"), and "human placental lactogen (hPL)" in `-038` (R
+    #23). All are false as written. Swap them for OpenStax terms if the
+    course should never show them.
+57. **Skips David may want to revisit, development_and_inheritance (16):**
+    Claude A's 12 (with reasons in the approval request) and the 4 David
+    removed at approval; R #71 was replaced, not skipped. Facts that left the
+    topic with them:
+    - the fast (electrical) block to polyspermy (R #9); `-022` (R #10) still
+      asks the cortical reaction;
+    - sperm clearing the corona radiata (R #6; reproductive_system F #19 and
+      F #14 still cover the layers);
+    - fetal cortisol and prostaglandins in starting labor (R #58; "the rise in
+      fetal cortisol" is still a distractor in `-004`);
+    - human placental lactogen (R #51);
+    - crowning (R #71) and engagement (R #68), now distractors only (56);
+    - brain-development timings (R #39).
+58. **Thin subtopic, development_and_inheritance:** Fertilization has 7
+    (`-017`–`-023`) after David removed R #9 and R #6, one below the target
+    of 8. Every other subtopic has 12 or more.
+59. **Out of scope, development_and_inheritance:** R #31 and #32 are filed
+    under `blood_vessels` in the audit and are already in the bank; Meiosis
+    Review #3 is the item in loose end 51.
+60. **Tier skew, development_and_inheritance:** 73 / 15 / 2 (81% / 17% / 2%),
+    against the bank's 1,668 / 1,260 / 240 (53% / 40% / 8%). The chapter is
+    stage names, timings and terms (Childbirth is all 16 tier 1). Tier 3 is
+    two originals: `-029` (the hemophilia cross) and `-032` (the ABO cross).
+    No grades were inflated.
